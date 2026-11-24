@@ -825,9 +825,9 @@ export const I18N = {
       dealTitle: 'Условия сделки и открытые права (Commercial Terms & Rights)',
       dealBody:
         'Открыты права на Большой Китай (Mainland China, Hong Kong, Macau, Taiwan) и международные территории (Theatrical, VOD/SVOD, TV, Ancillary). Команда открыта к подписанию предварительного договора (Pre-Buy / Co-Distribution) или Меморандума о взаимопонимании (MOU) на этапе чернового монтажа (Rough Cut) с предоставлением закрытого скринера «рыбы» для аккредитованных байеров.',
-      musicTitle: 'Эксклюзивный музыкальный ко-маркетинг: «Я — это ты» × Димаш Кудайберген',
+      musicTitle: 'Эксклюзивный музыкальный ко-маркетинг: «Я — это ты» — Мурат Насыров',
       musicBody:
-        'Официально очищены права у наследников Мурата Насырова на создание новой заглавной версии легендарного хита «Я — это ты» («I Am You» / 《我是你》) специально для фильма. Эксклюзивная опция для китайских партнёров: совместная запись официального саундтрека на китайском языке (Mandarin) в исполнении Димаша Кудайбергена (迪玛希) или топ-звезды КНР.',
+        'Официально очищены права у наследников Мурата Насырова на создание новой заглавной версии легендарного хита «Я — это ты» («I Am You» / 《我是你》) специально для фильма. Эксклюзивная опция для международных и китайских партнёров: совместная запись локализованного саундтрека.',
       screeningRoomTitle: 'Кинозал референсного промо-ролика (3-Min Subtitled Preview)',
       disclaimerBadge: 'Work-in-Progress Rough Cut Reference — Temp Un-cleared Music for Tonal Preview Only',
       disclaimerText:
@@ -905,9 +905,9 @@ export const I18N = {
       dealTitle: 'Commercial Partnership & Available Rights',
       dealBody:
         'All rights open for Greater China (Mainland China, Hong Kong, Macau, Taiwan) and international territories (Theatrical, VOD/SVOD, TV, Ancillary). Open to early Pre-Buy Agreements, Co-Distribution, or Memorandum of Understanding (MOU) at the current Rough Cut stage, with private screener access provided to accredited buyers.',
-      musicTitle: 'Music Strategy & China Co-Marketing: “I Am You” × Dimash Qudaibergen',
+      musicTitle: 'Music Strategy & Co-Marketing: “Ya Eto Ty” (“I Am You”) — Murat Nasyrov',
       musicBody:
-        'Official rights secured from the heirs of Murat Nasyrov for a brand-new adaptation of the iconic hit “Ya Eto Ty” (“I Am You” / 《我是你》). Exclusive offer for China partners: opportunity to record an official Mandarin Chinese version with Dimash Qudaibergen (迪玛希) or a top Mainland Chinese star.',
+        'Official rights secured from the heirs of Murat Nasyrov for a brand-new adaptation of the iconic hit “Ya Eto Ty” (“I Am You” / 《我是你》). Exclusive offer for international and China partners: opportunity to co-produce an official localized version with a leading vocal star.',
       screeningRoomTitle: 'Reference Promo Reel Screening Room (3-Min Subtitled Assembly)',
       disclaimerBadge: 'Work-in-Progress Rough Cut Reference — Temp Un-cleared Music for Tonal Preview Only',
       disclaimerText:
@@ -985,9 +985,9 @@ export const I18N = {
       dealTitle: 'Коммерциялық серіктестік және құқықтар',
       dealBody:
         'Үлкен Қытай (Mainland China, Hong Kong, Macau, Taiwan) және халықаралық аумақтарға барлық құқықтар ашық. Бастапқы монтаж (Rough Cut) кезеңінде Pre-Buy, Co-Distribution немесе MOU (Өзара түсіністік туралы меморандум) жасасуға дайынбыз.',
-      musicTitle: 'Музыкалық ко-маркетинг: «Я — это ты» × Димаш Құдайберген',
+      musicTitle: 'Музыкалық ко-маркетинг: «Я — это ты» — Мұрат Насыров',
       musicBody:
-        'Мұрат Насыровтың мұрагерлерінен «Я — это ты» («I Am You») хитінің жаңа нұсқасына ресми құқықтар алынды. Қытай нарығы үшін Димаш Құдайбергенмен немесе ҚХР жұлдызымен қытай тіліндегі эксклюзивті саундтрек жазу мүмкіндігі ұсынылады.',
+        'Мұрат Насыровтың мұрагерлерінен «Я — это ты» («I Am You») хитінің жаңа нұсқасына ресми құқықтар алынды. Халықаралық және қытай нарығы үшін саундтректің жергілікті эксклюзивті нұсқасын бірлесіп жазу мүмкіндігі ұсынылады.',
       screeningRoomTitle: 'Референс промо-ролик кинозалы (3-Min Subtitled Preview)',
       disclaimerBadge: 'Work-in-Progress Rough Cut Reference — Temp Un-cleared Music for Tonal Preview Only',
       disclaimerText:
@@ -1065,9 +1065,9 @@ export const I18N = {
       dealTitle: '大中华区版权开放范围与合作模式 (Commercial Partnership)',
       dealBody:
         '全面开放中国大陆、中国香港、中国澳门及中国台湾地区全媒体版权（院线发行、流媒体VOD/SVOD、电视及航空衍生版权）。在当前粗剪阶段（Rough Cut），支持签订早期预购协议（Pre-Buy）、联合发行（Co-Distribution）或合作备忘录（MOU），并为认证买方开放内部全片粗剪审片链接。',
-      musicTitle: '旗舰音乐联合宣发："Ya Eto Ty" ("I Am You" / 《我是你》) × 迪玛希 (Dimash)',
+      musicTitle: '旗舰音乐联合宣发："Ya Eto Ty" ("I Am You" / 《我是你》) — 穆拉特·纳西罗夫',
       musicBody:
-        '剧组已正式获得传奇歌手穆拉特·纳西罗夫经典金曲 "Ya Eto Ty" ("I Am You" / 《我是你》) 的官方改编授权。中国合作方专属权益：可联合制作并特邀在中国极具国民度的哈萨克斯坦国宝级歌手迪玛希（Dimash Qudaibergen）或中国一线歌手录制专属中文版/双语版主题曲，引爆全网短视频与院线宣发。',
+        '剧组已正式获得传奇歌手穆拉特·纳西罗夫（Murat Nasyrov）经典金曲 "Ya Eto Ty" ("I Am You" / 《我是你》) 的官方改编授权。合作方专属权益：可联合制作并特邀一线实力歌手录制专属中文版/双语版主题曲，引爆全网短视频与院线宣发。',
       screeningRoomTitle: '3分钟中文字幕粗剪推介片审片室 (Reference Promo Screening Room)',
       disclaimerBadge: 'Work-in-Progress Rough Cut Reference — Temp Un-cleared Music for Tonal Preview Only',
       disclaimerText:
