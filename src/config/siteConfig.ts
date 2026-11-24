@@ -24,6 +24,5 @@ export const CONTACT_CONFIG = {
   phoneHref: 'tel:+77768006262',
   pitchDeckUrl: './NOT_EXTRA_CHINA_PITCH_DECK.pdf',
   ruDeckUrl: './NE_LISHNIE_Film_Pitch_Deck_RU.pdf',
-  instagramUrl: 'https://www.instagram.com/ne_lishnie_film',
   ticketsUrl: '#tickets', // Used when SITE_MODE === 'AUDIENCE'
 };

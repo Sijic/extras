@@ -52,7 +52,7 @@ const JOURNEY_COPY: Record<
         title: 'Слом жалости к себе и братство',
         body: 'Под чужим именем Расул попадает в суровый лагерь JANA MEN. Наставник Айтым не принимает отговорок, а Эльвира впервые учит его завязывать шнурки и верить в себя.',
         image: './stills/still_janamen_orange_lineup.jpg',
-        caption: 'Акт II · Реальные участники движения IBA JANA MEN',
+        caption: 'Акт II · Реальные участники движения JANA MEN',
       },
       {
         km: '28.0 КМ',
@@ -102,7 +102,7 @@ const JOURNEY_COPY: Record<
         title: 'Жігер сынағы және бауырмалдық',
         body: 'Бөтен есіммен JANA MEN лагеріне түскен Расул қатал жаттығулардан өтеді. Тәлімгер Айтым сылтауды қабылдамайды, ал Эльвира оған өзіне сенуді үйретеді.',
         image: './stills/still_janamen_orange_lineup.jpg',
-        caption: 'II Акт · IBA JANA MEN қозғалысының нақты қатысушылары',
+        caption: 'II Акт · JANA MEN қозғалысының нақты қатысушылары',
       },
       {
         km: '28.0 КМ',
@@ -152,7 +152,7 @@ const JOURNEY_COPY: Record<
         title: 'Breaking Self-Pity & Finding Brotherhood',
         body: 'Under a borrowed name, Rasul enters the relentless JANA MEN weight-loss camp. Mentor Aitym strips away excuses while Elvira teaches him to tie his laces and stand tall.',
         image: './stills/still_janamen_orange_lineup.jpg',
-        caption: 'Act II · Real IBA JANA MEN Movement Alumni',
+        caption: 'Act II · Real JANA MEN Movement Alumni',
       },
       {
         km: '28.0 KM',
@@ -202,7 +202,7 @@ const JOURNEY_COPY: Record<
         title: '撕碎自怜，遇见热血兄弟连',
         body: '化名进入严苛的 JANA MEN 减重营后，导师艾特姆拒绝一切借口，管理员艾尔薇拉耐心教他系紧鞋带、重拾做人的尊严。',
         image: './stills/still_janamen_orange_lineup.jpg',
-        caption: '第二幕 · IBA JANA MEN 真实学员本色出演',
+        caption: '第二幕 · JANA MEN 真实学员本色出演',
       },
       {
         km: '28.0 公里',

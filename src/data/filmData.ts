@@ -295,7 +295,7 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
   {
     name: { ru: 'Айтым Жакупов', en: 'Aitym Zhakupov', kk: 'Айтым Жақұпов', zh: '艾特姆·贾库波夫 (Aitym Zhakupov)' },
     role: { ru: 'Наставник · Основатель JANA MEN', en: 'Mentor · Founder of JANA MEN', kk: 'Тәлімгер · JANA MEN негізін қалаушы', zh: '精神导师 · JANA MEN 创始人' },
-    image: './cast/aitym_zhakupov.png',
+    image: './stills/still_aitym_mentor.jpg',
   },
   {
     name: { ru: 'Камила Фун-Со', en: 'Kamila Fun-So', kk: 'Камила Фун-Со', zh: '卡米拉·冯-索 (Kamila Fun-So)' },
@@ -369,16 +369,16 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
   },
   {
     name: { ru: 'Расул Сабитов', en: 'Rasul Sabitov', kk: 'Расул Сабитов', zh: '拉苏尔·萨比托夫 (Rasul Sabitov)' },
-    role: { ru: 'Реальный участник IBA JANA MEN', en: 'Real Alumni of IBA JANA MEN', kk: 'IBA JANA MEN қатысушысы', zh: 'IBA JANA MEN 真实减重学员' },
+    role: { ru: 'Реальный участник JANA MEN', en: 'Real Alumni of JANA MEN', kk: 'JANA MEN қатысушысы', zh: 'JANA MEN 真实减重学员' },
     image: './cast/rasul_sabitov.png',
   },
   {
     name: { ru: 'Куандык Маткеримов', en: 'Kuandyk Matkerimov', kk: 'Қуандық Мәткерімов', zh: '库安德克·马特克里莫夫 (Kuandyk Matkerimov)' },
-    role: { ru: 'Реальный участник IBA JANA MEN', en: 'Real Alumni of IBA JANA MEN', kk: 'IBA JANA MEN қатысушысы', zh: 'IBA JANA MEN 真实减重学员' },
+    role: { ru: 'Реальный участник JANA MEN', en: 'Real Alumni of JANA MEN', kk: 'JANA MEN қатысушысы', zh: 'JANA MEN 真实减重学员' },
     image: './cast/kuandyk_matkerimov.png',
   },
   {
-    name: { ru: 'Участники проекта IBA JANA MEN', en: 'IBA JANA MEN Camp Participants', kk: 'IBA JANA MEN жобасының қатысушылары', zh: 'IBA JANA MEN 真实减重学员群像' },
+    name: { ru: 'Участники проекта JANA MEN', en: 'JANA MEN Camp Participants', kk: 'JANA MEN жобасының қатысушылары', zh: 'JANA MEN 真实减重学员群像' },
     role: { ru: 'Реальное братство трансформации (сброс свыше 1500 кг)', en: 'Real Transformation Brotherhood (1,500+ kg lost)', kk: 'Нақты трансформация бауырластығы', zh: '真实减重公益运动群像（累计减重1500+公斤）' },
     image: './cast/janamen_participants.png',
   },
@@ -399,10 +399,10 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       zh: '总制片人 · JANA MEN 运动创始人 · 本色出演精神导师',
     },
     bio: {
-      ru: 'Основатель реального движения трансформации IBA JANA MEN и генеральный продюсер картины. В фильме играет самого себя — бескомпромиссного наставника, чья сцена с латунными весами становится философским стержнем истории.',
-      en: 'Founder of the real-life IBA JANA MEN movement and General Producer. Portrays himself on screen—stripping away self-pity with his iconic brass scales philosophy.',
-      kk: 'IBA JANA MEN қозғалысының негізін қалаушы және фильмнің бас продюсері. Кадрда өз рөлін сомдап, жез таразы философиясы арқылы кейіпкерлердің рухын оятады.',
-      zh: 'IBA JANA MEN 真实减重公益运动创始人兼总制片人。在片中本色出演铁血而慈悲的导师艾特姆，其“黄铜天平”戏份是全片的精神内核。',
+      ru: 'Основатель реального движения трансформации JANA MEN и генеральный продюсер картины. В фильме играет самого себя — бескомпромиссного наставника, чья сцена с латунными весами становится философским стержнем истории.',
+      en: 'Founder of the real-life JANA MEN movement and General Producer. Portrays himself on screen—stripping away self-pity with his iconic brass scales philosophy.',
+      kk: 'JANA MEN қозғалысының негізін қалаушы және фильмнің бас продюсері. Кадрда өз рөлін сомдап, жез таразы философиясы арқылы кейіпкерлердің рухын оятады.',
+      zh: 'JANA MEN 真实减重公益运动创始人兼总制片人。在片中本色出演铁血而慈悲的导师艾特姆，其“黄铜天平”戏份是全片的精神内核。',
     },
     photo: './crew/aitym.jpg',
   },
@@ -460,10 +460,10 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       zh: '巴赫特詹·昆沙绍娃 (Bakhytzhan Kunshashova)',
     },
     role: {
-      ru: 'Исполнительный продюсер · Продюсер IBA JANA MEN',
-      en: 'Executive Producer · Producer IBA JANA MEN',
-      kk: 'Атқарушы продюсер · IBA JANA MEN продюсері',
-      zh: '执行制片人 · IBA JANA MEN 制片人',
+      ru: 'Исполнительный продюсер · Продюсер JANA MEN',
+      en: 'Executive Producer · Producer JANA MEN',
+      kk: 'Атқарушы продюсер · JANA MEN продюсері',
+      zh: '执行制片人 · JANA MEN 制片人',
     },
     bio: {
       ru: 'Руководит финансовым контуром, юридической базой, административным ресурсом и организацией съёмок в Астане.',

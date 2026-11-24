@@ -160,10 +160,10 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
       kk: 'JANA MEN сап түзеуі · Бірлік пен жігер',
     },
     caption: {
-      ru: 'Реальные участники движения IBA JANA MEN, сбросившие в сумме более 1 500 кг.',
-      en: 'Real IBA JANA MEN camp alumni who collectively shed over 1,500 kg.',
-      zh: '真实减重公益组织 IBA JANA MEN 学员本色出演，累计减重超1500公斤。',
-      kk: 'Жалпы 1 500 келіден астам салмақ тастаған IBA JANA MEN қозғалысының нақты қатысушылары.',
+      ru: 'Реальные участники движения JANA MEN, сбросившие в сумме более 1 500 кг.',
+      en: 'Real JANA MEN camp alumni who collectively shed over 1,500 kg.',
+      zh: '真实减重公益组织 JANA MEN 学员本色出演，累计减重超1500公斤。',
+      kk: 'Жалпы 1 500 келіден астам салмақ тастаған JANA MEN қозғалысының нақты қатысушылары.',
     },
   },
   {
@@ -553,7 +553,7 @@ export const CinemaLookbookSection: React.FC<{ lang: UILang }> = ({ lang }) => {
 
             <div className="pt-4 hairline-dashed flex flex-wrap items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.18em]">
               <span className="text-[#38BDF8]">{t.authors}</span>
-              <span className="text-[#64748B]">BIG MOVIE STUDIO × IBA JANA MEN</span>
+              <span className="text-[#64748B]">BIG MOVIE STUDIO × JANA MEN</span>
             </div>
           </div>
 

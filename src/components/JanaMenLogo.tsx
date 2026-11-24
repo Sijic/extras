@@ -6,7 +6,7 @@ interface JanaMenLogoProps extends React.SVGProps<SVGSVGElement> {
 }
 
 /**
- * Official-style JAÑA MEN movement emblem matching @ne_lishnie_film posters:
+ * Official-style JAÑA MEN movement emblem matching NOT EXTRA / НЕ ЛИШНИЕ key art:
  * Bold dynamic slanted yellow-gold "JAÑA" plate stacked over high-contrast black/white "MEN" plate.
  */
 export const JanaMenLogo: React.FC<JanaMenLogoProps> = ({ size = 'md', className = '', ...rest }) => {

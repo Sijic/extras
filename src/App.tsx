@@ -9,7 +9,6 @@ import {
   Check,
   Mail,
   Phone,
-  Instagram,
   MessageCircle,
   ChevronDown,
   ChevronUp,
@@ -99,7 +98,6 @@ interface PageCopy {
   contactRole: string;
   contactLocation: string;
   contactWechatNote: string;
-  contactInstaNote: string;
   contactCopy: string;
   contactCopied: string;
   contactDomainLabel: string;
@@ -117,7 +115,7 @@ const COPY: Record<UILang, PageCopy> = {
   en: {
     docTitle: 'NOT EXTRA — Official International Sales & Distribution Website (Spring 2027)',
     filmTitle: 'NOT EXTRA',
-    studioLine: 'BIG MOVIE STUDIO · IBA JANA MEN',
+    studioLine: 'BIG MOVIE STUDIO · JANA MEN',
     genre: 'INSPIRATIONAL SPORTS DRAMEDY · FEATURE FILM',
     slateMeta: '2.39:1 SCOPE · 24 FPS · 4K DCP',
     statusText: 'POST-PRODUCTION (ROUGH CUT IN PROGRESS)',
@@ -228,7 +226,6 @@ const COPY: Record<UILang, PageCopy> = {
     contactRole: 'Showrunner & Lead Producer · Direct Acquisition Desk',
     contactLocation: 'BIG MOVIE STUDIO · ASTANA, KAZAKHSTAN',
     contactWechatNote: 'Direct Phone & WeChat ID Available upon Request',
-    contactInstaNote: 'Official Film Instagram',
     contactCopy: 'COPY',
     contactCopied: 'COPIED',
     contactDomainLabel: 'DOMAIN: EXTRAS.SIJICBOND.SITE',
@@ -238,7 +235,7 @@ const COPY: Record<UILang, PageCopy> = {
     deckPrimaryBtn: 'Download Greater China Deck (PDF)',
     deckSecondaryBtn: 'Visual Cast Deck (RU PDF)',
     deckSlideLabel: 'SLIDE',
-    footerRights: '© 2026–2027 Big Movie Studio & IBA JANA MEN Movement (Astana, Kazakhstan). All Rights Reserved.',
+    footerRights: '© 2026–2027 Big Movie Studio & JANA MEN Movement (Astana, Kazakhstan). All Rights Reserved.',
     chapters: [
       { id: 'hero', num: '01', label: 'PROLOGUE' },
       { id: 'journey', num: '02', label: '42.2 KM' },
@@ -251,7 +248,7 @@ const COPY: Record<UILang, PageCopy> = {
   zh: {
     docTitle: '《绝不多余》 / 《并非多余》 — 官方大中华区发行与审片平台 (2027年春季)',
     filmTitle: '《绝不多余》',
-    studioLine: 'BIG MOVIE STUDIO · IBA JANA MEN',
+    studioLine: 'BIG MOVIE STUDIO · JANA MEN',
     genre: '励志体育轻喜剧 / 剧情片 · 院线长片',
     slateMeta: '2.39:1 宽银幕 · 24帧 · 4K DCP',
     statusText: '后期制作阶段（粗剪进行中）',
@@ -361,7 +358,6 @@ const COPY: Record<UILang, PageCopy> = {
     contactRole: '剧集总监与领衔制片人 · 大中华区版权直联',
     contactLocation: 'BIG MOVIE STUDIO · 哈萨克斯坦阿斯塔纳',
     contactWechatNote: '电话与微信号 (WeChat ID) 欢迎邮件索取直联',
-    contactInstaNote: '',
     contactCopy: '复制邮箱',
     contactCopied: '已复制',
     contactDomainLabel: '官方域名：EXTRAS.SIJICBOND.SITE',
@@ -371,7 +367,7 @@ const COPY: Record<UILang, PageCopy> = {
     deckPrimaryBtn: '下载大中华区推介手册 (PDF)',
     deckSecondaryBtn: '查看原版视觉画册 (PDF)',
     deckSlideLabel: '第',
-    footerRights: '© 2026–2027 Big Movie Studio & IBA JANA MEN Movement（哈萨克斯坦阿斯塔纳）保留所有权利。',
+    footerRights: '© 2026–2027 Big Movie Studio & JANA MEN Movement（哈萨克斯坦阿斯塔纳）保留所有权利。',
     chapters: [
       { id: 'hero', num: '01', label: '序幕' },
       { id: 'journey', num: '02', label: '42.2公里' },
@@ -384,7 +380,7 @@ const COPY: Record<UILang, PageCopy> = {
   ru: {
     docTitle: 'НЕ ЛИШНИЕ — Официальный сайт для дистрибьюторов и фестивалей (Весна 2027)',
     filmTitle: 'НЕ ЛИШНИЕ',
-    studioLine: 'BIG MOVIE STUDIO · IBA JANA MEN',
+    studioLine: 'BIG MOVIE STUDIO · JANA MEN',
     genre: 'ПСИХОЛОГИЧЕСКОЕ СПОРТИВНОЕ ДРАМЕДИ · ПОЛНЫЙ МЕТР',
     slateMeta: '2.39:1 ШИРОКИЙ ЭКРАН · 24 КАДР/С · 4K DCP',
     statusText: 'ПОСТПРОДАКШН (ЧЕРНОВОЙ МОНТАЖ)',
@@ -494,7 +490,6 @@ const COPY: Record<UILang, PageCopy> = {
     contactRole: 'Шоураннер и ведущий продюсер · Прямые переговоры',
     contactLocation: 'BIG MOVIE STUDIO · АСТАНА, КАЗАХСТАН',
     contactWechatNote: 'Телефон и WeChat ID предоставляются по запросу',
-    contactInstaNote: 'Официальный Instagram фильма',
     contactCopy: 'КОПИРОВАТЬ',
     contactCopied: 'СКОПИРОВАНО',
     contactDomainLabel: 'ДОМЕН: EXTRAS.SIJICBOND.SITE',
@@ -504,7 +499,7 @@ const COPY: Record<UILang, PageCopy> = {
     deckPrimaryBtn: 'Скачать презентацию для Китая (PDF)',
     deckSecondaryBtn: 'Каст-презентация «НЕ ЛИШНИЕ» (PDF)',
     deckSlideLabel: 'СЛАЙД',
-    footerRights: '© 2026–2027 Big Movie Studio и движение IBA JANA MEN (Астана, Казахстан). Все права защищены.',
+    footerRights: '© 2026–2027 Big Movie Studio и движение JANA MEN (Астана, Казахстан). Все права защищены.',
     chapters: [
       { id: 'hero', num: '01', label: 'ПРОЛОГ' },
       { id: 'journey', num: '02', label: '42.2 КМ' },
@@ -552,7 +547,7 @@ const COPY: Record<UILang, PageCopy> = {
     castTag: 'БАСТЫ РӨЛДЕР ЖӘНЕ ШЫНАЙЫ ӨЗГЕРІС',
     castTitle: 'Актёрлік құрам мен шығармашылық топ',
     castSub:
-      'Ешқандай силикон мен жасанды грим жоқ — басты рөлдегі Ерсұлтан Уаис пен IBA JANA MEN қозғалысының нақты қатысушылары.',
+      'Ешқандай силикон мен жасанды грим жоқ — басты рөлдегі Ерсұлтан Уаис пен JANA MEN қозғалысының нақты қатысушылары.',
     ensembleTag: 'ФИЛЬМНІҢ ТОЛЫҚ АКТЁРЛІК АНСАМБЛІ',
     ensembleTitle: 'Екінші пландағы актёрлер, чемпиондар және JANA MEN',
     expandCredits: 'Барлық 150+ шығармашылық топ титрін ашу',
@@ -627,7 +622,6 @@ const COPY: Record<UILang, PageCopy> = {
     contactRole: 'Шоураннер және продюсер · Дистрибуция бойынша тікелей байланыс',
     contactLocation: 'BIG MOVIE STUDIO · АСТАНА, ҚАЗАҚСТАН',
     contactWechatNote: 'Тікелей телефон және WeChat ID сұраныс бойынша беріледі',
-    contactInstaNote: 'Фильмнің ресми Instagram парақшасы',
     contactCopy: 'КӨШІРУ',
     contactCopied: 'КӨШІРІЛДІ',
     contactDomainLabel: 'ДОМЕН: EXTRAS.SIJICBOND.SITE',
@@ -637,7 +631,7 @@ const COPY: Record<UILang, PageCopy> = {
     deckPrimaryBtn: 'Презентацияны жүктеу (PDF)',
     deckSecondaryBtn: 'Актёрлік питч-дек (RU PDF)',
     deckSlideLabel: 'СЛАЙД',
-    footerRights: '© 2026–2027 Big Movie Studio және IBA JANA MEN қозғалысы (Астана, Қазақстан). Барлық құқықтар қорғалған.',
+    footerRights: '© 2026–2027 Big Movie Studio және JANA MEN қозғалысы (Астана, Қазақстан). Барлық құқықтар қорғалған.',
     chapters: [
       { id: 'hero', num: '01', label: 'ПРОЛОГ' },
       { id: 'journey', num: '02', label: '42.2 КМ' },
@@ -776,7 +770,7 @@ export default function App() {
       {/* ==================== CLEAN EDITORIAL TOP BAR (ROYAL SKY NAVY — MATCHES BLUE SKY HERO) ==================== */}
       <header className="fixed top-0 left-0 right-0 z-50 bg-[#07336B]/95 backdrop-blur-md border-b border-white/15">
         <div className="max-w-[1380px] mx-auto px-3 sm:px-8 h-16 flex items-center justify-between gap-2 sm:gap-4">
-          {/* Brand Logo Title in Official @ne_lishnie_film Red + White Palette */}
+          {/* Brand Logo Title in Official Film Red + White Palette */}
           <a
             href="#hero"
             onClick={(e) => {
@@ -1493,7 +1487,7 @@ export default function App() {
               </div>
             </div>
 
-            {/* Direct Executive Contact Desk (Strictly hides Instagram in ZH / ?market=cn) */}
+            {/* Direct Executive Contact Desk */}
             <div className="lg:col-span-5 p-6 sm:p-8 rounded-2xl bg-[#0B1424] border border-[#F8FAFC]/16 flex flex-col justify-between">
               <div className="space-y-4">
                 <div className="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-[#E61E2A]">
@@ -1548,8 +1542,8 @@ export default function App() {
                   </div>
                 </a>
 
-                {/* Social Channel: WeChat (+7 776 800 6262) for Chinese | Instagram (@ne_lishnie_film) for RU / KK / EN */}
-                {hideWesternSocials ? (
+                {/* Direct WeChat Channel (+7 776 800 6262) for Chinese buyers */}
+                {hideWesternSocials && (
                   <div
                     data-testid="wechat-contact-card"
                     className="p-3.5 rounded-xl bg-[#071F14] border border-[#07C160]/45 flex items-center justify-between gap-2"
@@ -1575,20 +1569,6 @@ export default function App() {
                       <span>{copiedWechat ? c.contactCopied : '复制微信'}</span>
                     </button>
                   </div>
-                ) : (
-                  <a
-                    href={CONTACT_CONFIG.instagramUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-testid="instagram-link"
-                    className="p-3.5 rounded-xl bg-[#060B14] border border-[#F8FAFC]/12 hover:border-[#E61E2A]/60 flex items-center gap-3 transition-colors"
-                  >
-                    <Instagram className="w-4 h-4 text-[#E61E2A] flex-shrink-0" />
-                    <div>
-                      <div className="font-semibold text-xs sm:text-sm text-[#F8FAFC]">@ne_lishnie_film</div>
-                      <div className="text-[10px] text-[#64748B]">{c.contactInstaNote}</div>
-                    </div>
-                  </a>
                 )}
               </div>
 
@@ -1684,16 +1664,6 @@ export default function App() {
             <a href={CONTACT_CONFIG.phoneHref} className="hover:text-[#F8FAFC] transition-colors">
               {CONTACT_CONFIG.phone}
             </a>
-            {!hideWesternSocials && (
-              <a
-                href={CONTACT_CONFIG.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-[#E61E2A] transition-colors"
-              >
-                @ne_lishnie_film
-              </a>
-            )}
           </div>
         </div>
       </footer>
