@@ -41,7 +41,7 @@ const JOURNEY_COPY: Record<
         kg: '207 КГ',
         landmark: 'АСТАНА АРЕНА · СТАРТ',
         title: 'Невидимка в оранжевом жилете',
-        body: 'Подтрибунная каморка, постеры Джеки Чана и тяжёлое дыхание на каждом шаге. Случайная трагедия на ночной беговой дорожке меняет жизнь Расула навсегда.',
+        body: 'Подтрибунная каморка, постеры Джеки Чана и тяжёлое дыхание. После ночной гибели Артёма (бывшего детдомовца и зэка, похудевшего с 200 до 110 кг ради дочери Юли) Расул в панике забирает его рюкзак — с марафонкой, дневником и пульсометром.',
         image: './stills/still_stadium_vest.jpg',
         caption: 'Акт I · Ночной стадион Астаны',
       },
@@ -49,17 +49,17 @@ const JOURNEY_COPY: Record<
         km: '14.5 КМ',
         kg: '182 КГ',
         landmark: 'МОСТ ЧЕРЕЗ ЕСИЛЬ · ЛАГЕРЬ JANA MEN',
-        title: 'Слом жалости к себе и братство',
-        body: 'Под чужим именем Расул попадает в суровый лагерь JANA MEN. Наставник Айтым не принимает отговорок, а Эльвира впервые учит его завязывать шнурки и верить в себя.',
+        title: '12 гигантов, клетка-сетка и живая любовь',
+        body: 'Надев марафонку Артёма под именем «Султан», Расул попадает в лагерь Айтыма среди 12 гигантов — чья комедия взрывается за клеткой-сеткой у генератора хоровым пением «Я — это ты». Эльвира учит его читать и верить в себя, и между ними рождается любовь.',
         image: './stills/still_janamen_orange_lineup.jpg',
-        caption: 'Акт II · Реальные участники движения JANA MEN',
+        caption: 'Акт II · 12 гигантов лагеря JANA MEN',
       },
       {
         km: '28.0 КМ',
         kg: '158 КГ',
         landmark: 'БАЙТЕРЕК · ХАН ШАТЫР · ПИРАМИДА',
         title: 'Новое дыхание и правда о дневнике',
-        body: 'Килограммы уходят вместе со страхом. Впервые без стыда глядя в зеркало, Расул узнаёт горькую правду о погибшем Артёме — и решает бежать уже не за чужую легенду, а ради живых.',
+        body: 'Килограммы уходят вместе со страхом. Впервые без стыда глядя в зеркало, Расул узнаёт правду о прошлом Артёма — и решает бежать уже не за чужую легенду, а ради живых.',
         image: './stills/still_dulyga_blinds.jpg',
         caption: 'Акт III · Достоинство и выбор',
       },
@@ -68,11 +68,11 @@ const JOURNEY_COPY: Record<
         kg: '135 КГ',
         landmark: 'EXPO «НУР АЛЕМ» · ФИНИШНАЯ АРКА',
         title: SHOW_B2B_SPOILERS
-          ? 'Разворот за 10 метров до финиша'
+          ? 'Разворот за 10 метров до финиша и новая семья'
           : 'Финишная прямая: выбор длиною в жизнь',
         body: SHOW_B2B_SPOILERS
-          ? 'Реальный марафон Астаны среди тысяч бегунов. За десять метров до медали Расул разворачивается против толпы, чтобы спасти задыхающуюся Юлю — и впервые становится главным героем своей жизни.'
-          : 'Реальный марафон Астаны среди тысяч бегунов. На последних метрах дистанции Расулу предстоит решить, что для него важнее: заветная медаль или цена человеческой жизни.',
+          ? 'Реальный марафон Астаны среди тысяч бегунов. За 10 метров до арки Расул побеждает детский страх и спасает чужую жизнь — а в солнечном финале они с Эльвирой воспитывают приёмного сына из детдома.'
+          : 'Реальный марафон Астаны среди тысяч бегунов. На последних метрах дистанции Расул делает главный выбор жизни, обретая своё имя и настоящую семью.',
         image: './stills/still_finish_arch.jpg',
         caption: 'Финал · Живая съёмка Астана Марафона',
       },
@@ -91,7 +91,7 @@ const JOURNEY_COPY: Record<
         kg: '207 КГ',
         landmark: 'АСТАНА АРЕНА · БАСТАУ',
         title: 'Қызғылт-сары жилеттегі «көрінбейтін» жан',
-        body: 'Стадион астындағы шағын бөлме, Джеки Чан постерлері және әр қадамдағы ауыр тыныс. Түнгі жүгіру жолындағы кездейсоқ оқиға Расулдың өмірін түбегейлі өзгертеді.',
+        body: 'Стадион астындағы бөлме мен Джеки Чан постерлері. Түнгі жолақта Артём көз жұмған соң, Расул оның рюкзагын (ішінде марафонка, күнделік және пульсометр) алып кетеді.',
         image: './stills/still_stadium_vest.jpg',
         caption: 'I Акт · Түнгі стадион',
       },
@@ -99,10 +99,10 @@ const JOURNEY_COPY: Record<
         km: '14.5 КМ',
         kg: '182 КГ',
         landmark: 'ЕСІЛ КӨПІРІ · JANA MEN ЛАГЕРІ',
-        title: 'Жігер сынағы және бауырмалдық',
-        body: 'Бөтен есіммен JANA MEN лагеріне түскен Расул қатал жаттығулардан өтеді. Тәлімгер Айтым сылтауды қабылдамайды, ал Эльвира оған өзіне сенуді үйретеді.',
+        title: 'Тор-қоршаудағы 12 алып және махаббат',
+        body: 'Артёмның марафонкасын киіп «Сұлтан» атымен 12 алыптың ортасына түскен Расул тор-қоршауда «Я — это ты» әнін бірге шырқайды. Эльвира оған оқуды және өзіне сенуді үйретіп, екеуінің арасында махаббат туады.',
         image: './stills/still_janamen_orange_lineup.jpg',
-        caption: 'II Акт · JANA MEN қозғалысының нақты қатысушылары',
+        caption: 'II Акт · JANA MEN лагерінің 12 алыбы',
       },
       {
         km: '28.0 КМ',
@@ -118,11 +118,11 @@ const JOURNEY_COPY: Record<
         kg: '135 КГ',
         landmark: 'EXPO «НҰР ӘЛЕМ» · МӘРЕ АРКАСЫ',
         title: SHOW_B2B_SPOILERS
-          ? 'Мәреге 10 метр қалғандағы шешім'
+          ? 'Мәреге 10 метр қалғандағы шешім және жаңа отбасы'
           : 'Мәре сызығындағы шешуші таңдау',
         body: SHOW_B2B_SPOILERS
-          ? 'Мыңдаған желаяқ қатысқан нағыз Астана марафоны. Мәреге 10 метр қалғанда Расул медальдан бас тартып, Юляны құтқару үшін кері бұрылады.'
-          : 'Мыңдаған желаяқ қатысқан нағыз Астана марафоны. Қашықтықтың соңғы метрлерінде Расул өміріндегі ең маңызды таңдаудың алдында тұрады.',
+          ? 'Мыңдаған желаяқ қатысқан нағыз Астана марафоны. Мәреге 10 метр қалғанда Расул өзге адамның өмірін құтқарып, финалда Эльвира екеуі балалар үйінен ұл асырап алады.'
+          : 'Мыңдаған желаяқ қатысқан нағыз Астана марафоны. Қашықтықтың соңғы метрлерінде Расул өз есімі мен шынайы отбасына апарар шешім қабылдайды.',
         image: './stills/still_finish_arch.jpg',
         caption: 'Финал · Нағыз Астана марафонындағы түсірілім',
       },
@@ -140,8 +140,8 @@ const JOURNEY_COPY: Record<
         km: '00.0 KM',
         kg: '207 KG',
         landmark: 'ASTANA ARENA · START LINE',
-        title: 'The Invisible Man in an Orange Vest',
-        body: 'A basement room lined with 1980s Jackie Chan posters and breathless midnight shifts. One accidental tragedy on the night track ignites a journey he never planned.',
+        title: 'The Invisible Man & Artyom’s Backpack',
+        body: 'A basement room lined with Jackie Chan posters. After former convict Artyom dies on the night track, Rasul panics and grabs his backpack—containing his marathon jersey, diary, and smartwatch.',
         image: './stills/still_stadium_vest.jpg',
         caption: 'Act I · Night Stadium, Astana',
       },
@@ -149,10 +149,10 @@ const JOURNEY_COPY: Record<
         km: '14.5 KM',
         kg: '182 KG',
         landmark: 'ISHIM BRIDGE · JANA MEN CAMP',
-        title: 'Breaking Self-Pity & Finding Brotherhood',
-        body: 'Under a borrowed name, Rasul enters the relentless JANA MEN weight-loss camp. Mentor Aitym strips away excuses while Elvira teaches him to tie his laces and stand tall.',
+        title: '12 Giants, The Wire-Mesh Cage & Love',
+        body: 'Wearing Artyom’s jersey as "Sultan," Rasul joins 12 JANA MEN giants—who rattle a police wire-mesh cage by a generator singing "Ya Eto Ty" together—while Elvira teaches him to read and believe in himself, sparking true love.',
         image: './stills/still_janamen_orange_lineup.jpg',
-        caption: 'Act II · Real JANA MEN Movement Alumni',
+        caption: 'Act II · 12 Giants of JANA MEN Camp',
       },
       {
         km: '28.0 KM',
@@ -168,11 +168,11 @@ const JOURNEY_COPY: Record<
         kg: '135 KG',
         landmark: 'EXPO NUR ALEM · FINISH ARCH',
         title: SHOW_B2B_SPOILERS
-          ? 'Turning Back 10 Meters From Glory'
+          ? '10 Meters From Glory & A New Family'
           : 'The Final Stretch: What Truly Matters',
         body: SHOW_B2B_SPOILERS
-          ? 'Shot live inside the real Astana Marathon. Ten meters from the finish arch, Rasul turns against the crowd to save Yulia from an asthma attack—finally claiming his own name.'
-          : 'Shot live inside the real Astana Marathon surrounded by thousands of runners. In the final heartbeat before the finish arch, Rasul faces an impossible choice that will define who he really is.',
+          ? 'Shot live inside the real Astana Marathon. Ten meters from the finish arch, Rasul conquers his childhood fear and saves Yulia—leading to a sunlit finale where he and Elvira raise their adopted son from an orphanage.'
+          : 'Shot live inside the real Astana Marathon surrounded by thousands of runners. In the final heartbeat before the finish arch, Rasul makes a choice that earns his true name and a real family.',
         image: './stills/still_finish_arch.jpg',
         caption: 'Finale · Live Astana Marathon Capture',
       },
@@ -190,8 +190,8 @@ const JOURNEY_COPY: Record<
         km: '00.0 公里',
         kg: '207 公斤',
         landmark: '阿斯塔纳竞技场 · 起点',
-        title: '身着橙色背心的“透明人”',
-        body: '贴满80年代成龙与李小龙海报的看台储物间，每一步都沉重喘息。深夜跑道上的一场意外，彻底改写了他的人生轨迹。',
+        title: '身着橙色背心的“透明人”与背包',
+        body: '贴满成龙海报的看台储物间。深夜跑道上阿尔乔姆意外离世后，拉苏尔慌乱中带走他的背包——内装马拉松战袍、日记本与心率表。',
         image: './stills/still_stadium_vest.jpg',
         caption: '第一幕 · 深夜体育场',
       },
@@ -199,10 +199,10 @@ const JOURNEY_COPY: Record<
         km: '14.5 公里',
         kg: '182 公斤',
         landmark: '伊希姆河大桥 · JANA MEN 训练营',
-        title: '撕碎自怜，遇见热血兄弟连',
-        body: '化名进入严苛的 JANA MEN 减重营后，导师艾特姆拒绝一切借口，管理员艾尔薇拉耐心教他系紧鞋带、重拾做人的尊严。',
+        title: '十二巨人铁丝网合唱与真爱觉醒',
+        body: '穿上马拉松战袍化名“苏丹”加入12位 JANA MEN 巨人，被警察关进发电机旁铁丝网后齐唱《我是你》笑泪交织；艾尔薇拉教他读书与自信，两人萌生真爱。',
         image: './stills/still_janamen_orange_lineup.jpg',
-        caption: '第二幕 · JANA MEN 真实学员本色出演',
+        caption: '第二幕 · JANA MEN 十二巨人兄弟连',
       },
       {
         km: '28.0 公里',
@@ -217,10 +217,10 @@ const JOURNEY_COPY: Record<
         km: '42.2 公里',
         kg: '135 公斤',
         landmark: '世博球形馆 · 万人马拉松终点拱门',
-        title: SHOW_B2B_SPOILERS ? '距离终点10米的逆流转身' : '终点线前的终极抉择',
+        title: SHOW_B2B_SPOILERS ? '距离终点10米的逆转与温暖新家' : '终点线前的终极抉择',
         body: SHOW_B2B_SPOILERS
-          ? '阿斯塔纳官方万人马拉松实景拍摄。在触手可及的终点线前10米，拉苏尔毅然转身救下哮喘发作的尤莉亚，真正成为自己人生的主角。'
-          : '阿斯塔纳官方万人马拉松实景拍摄。在触手可及的终点拱门前，拉苏尔迎来改写命运的终极一战——真正的胜利，远不止于一块奖牌。',
+          ? '阿斯塔纳官方万人马拉松实景拍摄。终点前10米拉苏尔战胜童年恐惧挺身救人；阳光结局中他与艾尔薇拉收养孤儿院男孩，组建真正的家。'
+          : '阿斯塔纳官方万人马拉松实景拍摄。在触手可及的终点拱门前，拉苏尔迎来改写命运的终极一战——赢回真名与真正的家。',
         image: './stills/still_finish_arch.jpg',
         caption: '高潮终章 · 万人马拉松真实赛场跟拍',
       },

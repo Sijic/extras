@@ -17,6 +17,7 @@ const MODAL_TEXT: Record<
     headerTitle: string;
     disclaimerLine: string;
     contactDesk: string;
+    closeLabel: string;
     pinTitle: string;
     pinSub: string;
     pinError: string;
@@ -24,10 +25,11 @@ const MODAL_TEXT: Record<
   }
 > = {
   en: {
-    headerTitle: '3-MINUTE OFFICIAL PROMO REEL · SUBTITLED',
+    headerTitle: '3-MINUTE OFFICIAL PROMO REEL · 2.39:1 SCOPE',
     disclaimerLine:
-      'Rough Cut assembly with temporary reference music & pre-DI color. Final 4K DCP delivery: Spring 2027.',
+      'Rough Cut assembly with temporary reference music & pre-DI color. Theatrical release: March 4, 2027 (ASCAR Cinema).',
     contactDesk: 'Producer Desk',
+    closeLabel: 'Close',
     pinTitle: 'Screener Access PIN',
     pinSub: 'Enter the 4-digit buyer PIN code to unlock playback.',
     pinError: 'Incorrect PIN code. Please try again.',
@@ -36,28 +38,31 @@ const MODAL_TEXT: Record<
   zh: {
     headerTitle: '3分钟官方中文字幕推介片 · 直连播放',
     disclaimerLine:
-      '当前为早期粗剪样片（含临时参考配乐与预调色）。最终4K DCP母带将于2027年春季交付。',
+      '当前为早期粗剪样片（含临时参考配乐与预调色）。院线公映：2027年3月4日（ASCAR Cinema 发行）。',
     contactDesk: '制片人直联邮箱',
+    closeLabel: '关闭',
     pinTitle: '内部审片访问密码',
     pinSub: '请输入4位买方授权密码以解锁播放。',
     pinError: '密码错误，请重新输入。',
     pinUnlock: '解锁播放',
   },
   ru: {
-    headerTitle: '3-МИНУТНЫЙ ПРОМО-РОЛИК · ПРЯМОЙ ПОТОК',
+    headerTitle: '3-МИНУТНЫЙ ПРОМО-РОЛИК · 2.39:1 БЕЗ СУБТИТРОВ',
     disclaimerLine:
-      'Черновой монтаж (Rough Cut) с референс-музыкой до финальной цветокоррекции DI. Финальный 4K DCP — весна 2027.',
+      'Черновой монтаж (Rough Cut) с референс-музыкой до финальной цветокоррекции DI. Премьера в кино: 4 марта 2027 (прокатчик ASCAR Cinema).',
     contactDesk: 'Почта продюсера',
+    closeLabel: 'Закрыть',
     pinTitle: 'Доступ по ПИН-коду',
     pinSub: 'Введите 4-значный код для просмотра закрытого скринера.',
     pinError: 'Неверный ПИН-код. Попробуйте снова.',
     pinUnlock: 'Открыть доступ',
   },
   kk: {
-    headerTitle: '3 МИНУТТЫҚ РЕСМИ ПРОМО-РОЛИК · ТІКЕЛЕЙ АҒЫН',
+    headerTitle: '3 МИНУТТЫҚ РЕСМИ ПРОМО-РОЛИК · 2.39:1',
     disclaimerLine:
-      'Алдын ала монтаждалған нұсқа (Rough Cut, референс-музыка және DI түс коррекциясына дейін). Финалдық 4K DCP — 2027 көктем.',
+      'Алдын ала монтаждалған нұсқа (Rough Cut, референс-музыка және DI түс коррекциясына дейін). Кинопрокат: 4 наурыз 2027 (ASCAR Cinema).',
     contactDesk: 'Продюсер поштасы',
+    closeLabel: 'Жабу',
     pinTitle: 'ПИН-код арқылы кіру',
     pinSub: 'Жабық көрсетілімді ашу үшін 4 таңбалы кодты енгізіңіз.',
     pinError: 'ПИН-код қате. Қайта енгізіңіз.',
@@ -73,6 +78,7 @@ export const PromoPlayerModal: React.FC<PromoPlayerModalProps> = ({ isOpen, onCl
   const [pinError, setPinError] = useState<boolean>(false);
 
   const copy = MODAL_TEXT[lang];
+  const videoSrc = lang === 'zh' ? PROMO_VIDEO_CONFIG.srcZh : PROMO_VIDEO_CONFIG.src;
 
   useEffect(() => {
     if (!isOpen) {
@@ -132,7 +138,7 @@ export const PromoPlayerModal: React.FC<PromoPlayerModalProps> = ({ isOpen, onCl
             type="button"
             onClick={onClose}
             data-testid="close-promo-modal-btn"
-            aria-label="Close"
+            aria-label={copy.closeLabel}
             className="p-1.5 rounded-full bg-white/10 text-slate-300 hover:text-white transition-colors flex-shrink-0"
           >
             <X className="w-4 h-4" />
@@ -170,9 +176,10 @@ export const PromoPlayerModal: React.FC<PromoPlayerModalProps> = ({ isOpen, onCl
             {/* Native GPU-Composited HTML5 Video Player — ZERO React re-renders during playback! */}
             <div className="relative aspect-video w-full bg-black rounded-xl overflow-hidden border border-white/10">
               <video
+                key={videoSrc}
                 ref={videoRef}
                 data-testid="promo-html5-video"
-                src={PROMO_VIDEO_CONFIG.src}
+                src={videoSrc}
                 poster={PROMO_VIDEO_CONFIG.poster}
                 controls
                 autoPlay

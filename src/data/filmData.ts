@@ -65,10 +65,10 @@ export const CAST_DATA: CastMember[] = [
       zh: '零虚假特效作弊 · 100%真实体能重塑',
     },
     desc: {
-      ru: '«Грустный великан» ростом за 185 см. Неграмотный уборщик стадиона в ярко-оранжевом жилете, заперший детские обиды и страх перед отчимом в броню из 207 килограммов. Присвоив имя погибшего марафонца Артёма и попав в лагерь «Не лишние» под именем «Султан», он выходит на трассу марафона Астаны, чтобы спасти чужую жизнь и впервые обрести собственное имя.',
-      en: 'A 207-kg "gentle giant" and stadium janitor in an orange vest who locked his childhood trauma inside a fortress of weight. Assuming the deceased runner Artyom’s identity at the "Not Extra" camp, he runs the 42.2 km Astana Marathon—ultimately turning back 10 meters from the finish line to save a life and reclaim his own soul.',
-      kk: 'Балалық шақтағы реніші мен қорқынышын 207 келілік тән сауытына қамаған стадион тазалаушысы. Қаза тапқан марафоншы Артемнің атын жамылып, «Сұлтан» есімімен «Артық емес» лагеріне түскен ол Астана марафонында өзгенің өмірін құтқарып, өз есімін қайтарады.',
-      zh: '身高超过185厘米的“温柔巨人”。这名不识字的体育场清洁工将童年创伤锁在207公斤的脂肪盔甲里。他化名“苏丹”进入“绝不多余”减重营，在42.2公里阿斯塔纳马拉松终点前10米毅然转身救人，赢回了自己的灵魂与尊严。',
+      ru: '«Грустный великан» ростом за 185 см. Одинокий неграмотный уборщик стадиона в оранжевом жилете, заперший детскую травму в броню из 207 кг. Забрав рюкзак погибшего Артёма с марафонкой и дневником, он под именем «Султан» попадает в лагерь среди 12 гигантов, выходит на трассу 42.2 км и в финале обретает с Эльвирой семью и приёмного сына из детдома.',
+      en: 'A 207-kg "gentle giant" and lonely illiterate stadium janitor who locked his childhood trauma inside a fortress of weight. Grabbing deceased runner Artyom’s backpack, marathon jersey, and diary, he enters Aitym’s camp among 12 giants, conquers the 42.2 km Astana Marathon, and builds a new family with Elvira and their adopted son from an orphanage.',
+      kk: 'Балалық жарасын 207 келі сауытқа жасырған стадион тазалаушысы. Қаза тапқан Артёмның рюкзагын (марафонкасы мен күнделігін) алып, «Сұлтан» атымен 12 алыптың лагеріне түседі, 42.2 км марафонда өзгені құтқарып, финалда Эльвирамен бірге балалар үйінен ұл асырап алады.',
+      zh: '身高超过185厘米的“温柔巨人”。这名孤单不识字的体育场清洁工将童年创伤锁在207公斤的盔甲里。他带走逝者阿尔乔姆装有马拉松战袍与日记的背包，化名“苏丹”闯入十二巨人减重营，跑完42.2公里，结局与艾尔薇拉收养孤儿院男孩组建温暖家庭。',
     },
     badge: {
       ru: 'Главная роль · Реальная трансформация',
@@ -107,10 +107,10 @@ export const CAST_DATA: CastMember[] = [
       zh: '外冷内热的温暖港湾',
     },
     desc: {
-      ru: 'Выпускница программы с армейской дисциплиной, скрывающая за строгим мундиром глубокую личную боль. Для Расула она становится первым близким человеком, который учит его завязывать крепкий узел на шнурках, выводить первые буквы и верить в себя.',
-      en: 'A strict, military-postured camp administrator hiding deep personal grief. She becomes Rasul’s human anchor—the first person to teach him how to tie a secure knot on his shoelaces, write his own name, and trust again.',
-      kk: 'Қатал тәртіптің артында жеке драмасын жасырған орталық түлегі. Расул үшін ол бау байлауды, әріп тануды және өз қадірін білуді үйреткен ең жақын жанға айналады.',
-      zh: '作风严谨的训练营管理员，在冷峻的外表下隐藏着个人伤痛。她成为拉苏尔生命中的温暖港湾——第一个教会他系紧鞋带、读书写字并重拾自尊的人。',
+      ru: 'Строгий администратор центра с глубокими шрамами боли внутри. Она учит неграмотного Расула читать и верить в себя, между ними рождается живая любовь, а в светлом финале фильма у них с Расулом — приёмный сын из детдома.',
+      en: 'Strict camp administrator carrying deep personal scars inside. She teaches illiterate Rasul to read and believe in himself, sparking a genuine love that blossoms into a sunlit finale raising their adopted son from an orphanage.',
+      kk: 'Сыртынан қатал, бірақ ішкі жарасы терең орталық әкімшісі. Ол сауаты жоқ Расулға оқуды және өзіне сенуді үйретеді — екеуінің арасында шынайы махаббат туып, финалда балалар үйінен ұл асырап алады.',
+      zh: '外冷内热的训练营管理员，内心藏着深沉伤痛。她教不识字的拉苏尔读书识字、重拾自信，两人萌生真挚爱情，并在阳光结局中共同收养了一名孤儿院男孩。',
     },
     badge: {
       ru: 'Главная женская роль',
@@ -136,10 +136,10 @@ export const CAST_DATA: CastMember[] = [
       zh: '阿尔乔姆（及跑者女儿尤莉亚 Yulia）',
     },
     role: {
-      ru: 'Катализатор сюжета · Наставник из дневника',
-      en: 'Story Catalyst · The Flawed Diary Idol',
-      kk: 'Сюжет катализаторы · Күнделік иесі',
-      zh: '故事催化剂 · 日记背后的复杂父亲',
+      ru: 'Бывший детдомовец и зэк (200 → 110 кг) · Отец Юли',
+      en: 'Ex-Orphan & Former Convict (200 → 110 kg) · Yulia’s Father',
+      kk: 'Бұрынғы балалар үйінің түлегі (200 → 110 кг) · Юляның әкесі',
+      zh: '曾从200公斤减至110公斤的孤儿院出身前囚犯 · 尤莉亚之父',
     },
     metric: '10 METERS',
     metricLabel: {
@@ -149,10 +149,10 @@ export const CAST_DATA: CastMember[] = [
       zh: '距离终点与女儿原谅的最后10米',
     },
     desc: {
-      ru: 'Марафонец, чья случайная смерть от астмы на ночной дорожке запускает путь Расула. Его дневник с цитатами Джеки Чана и Брюса Ли становится для Расула священной книгой — пока дочь Артёма Юля не раскрывает, что её отец был аферистом, сочившим красивую легенду ради её прощения.',
-      en: 'The runner whose fatal asthma attack sparks Rasul’s journey. His diary of 1980s Jackie Chan and Bruce Lee wisdom guides Rasul—until Artyom’s marathon-running daughter Yulia reveals her father was a con man who wrote a heroic myth to beg for her forgiveness.',
-      kk: 'Түнгі жолақта демікпеден қаза тапқан марафоншы. Оның Джеки Чан мен Брюс Ли цитаталарына толы күнделігі Расулға жол көрсетеді, ал қызы Юля әкесінің шынайы өміріндегі құпиясын ашады.',
-      zh: '因哮喘意外身亡的马拉松跑者。他写满成龙与李小龙武道哲学的日记成为拉苏尔的精神指南，直到他的跑者女儿尤莉亚揭开真相：这位“英雄父亲”实则是渴望女儿原谅的落魄骗子。',
+      ru: 'Не глянцевый профи-марафонец, а бывший детдомовец и бывший зэк, сам сбросивший вес с 200 до 110 кг и тайком бегавший по ночам ради мечты о дочери Юле. После его гибели на дорожке Расул забирает его рюкзак с марафонкой, дневником и смарт-часами.',
+      en: 'Not a glossy pro athlete, but a former orphan and ex-convict who shed weight from 200 to 110 kg and secretly trained at night for his daughter Yulia. After his fatal cardiac arrest on the track, Rasul takes his backpack, marathon jersey, diary, and smartwatch.',
+      kk: 'Кәсіби спортшы емес, қызы Юля үшін өзі 200-ден 110 келіге дейін арықтап, түнде жасырын жүгірген бұрынғы тұтқын. Ол түнгі жолақта көз жұмған соң, Расул оның рюкзагын, марафонкасын және күнделігін алады.',
+      zh: '并非光鲜的职业选手，而是曾重达200公斤、为女儿尤莉亚拼命减至110公斤的前囚犯。深夜跑道意外身亡后，拉苏尔带走了他装有马拉松战袍、日记与心率表的背包。',
     },
     badge: {
       ru: 'Главная роль',
@@ -172,16 +172,16 @@ export const CAST_DATA: CastMember[] = [
       zh: '杜勒加·阿克莫尔达 (Dulyga Akmolda)',
     },
     characterName: {
-      ru: 'Мастер драматического ансамбля',
-      en: 'Dramatic Ensemble Master',
-      kk: 'Драмалық ансамбль шебері',
-      zh: '哈萨克斯坦人民艺术家 · 实力戏骨',
+      ru: 'Завхоз стадиона Саныч',
+      en: 'Stadium Manager Sanych',
+      kk: 'Стадион шаруашылық меңгерушісі Саныч',
+      zh: '体育场主管萨ныч (Sanych)',
     },
     role: {
       ru: 'Народный артист Казахстана',
       en: 'People’s Artist of Kazakhstan',
       kk: 'Қазақстанның Халық әртісі',
-      zh: '国家级功勋演员 · 特别主演',
+      zh: '哈萨克斯坦人民艺术家 · 实力戏骨',
     },
     metric: 'LEGEND',
     metricLabel: {
@@ -191,10 +191,10 @@ export const CAST_DATA: CastMember[] = [
       zh: '殿堂级戏剧张力',
     },
     desc: {
-      ru: 'Один из крупнейших драматических актёров Казахстана, чья мощная экранная харизма придаёт картине фундаментальный объём и глубину.',
-      en: 'One of Kazakhstan’s greatest dramatic actors, bringing monumental emotional depth and authenticity to the ensemble.',
-      kk: 'Қазақ киносының ең ірі драмалық актерлерінің бірі, картинаға фундаменталды тереңдік береді.',
-      zh: '哈萨克斯坦最具分量的殿堂级戏剧演员之一，为影片注入深沉厚重的人性感染力。',
+      ru: 'Народный артист Казахстана в роли Завхоза стадиона Саныча — живого, острохарактерного и человечного героя, чья экранная харизма придаёт картине подлинную глубину и доверие зрителей всех поколений.',
+      en: 'People’s Artist of Kazakhstan starring as Stadium Manager Sanych—an unforgettable, deeply human character whose monumental screen presence anchors the film’s dramatic authenticity.',
+      kk: 'Қазақстанның Халық әртісі стадион шаруашылық меңгерушісі Саныч рөлінде — көрермен сенімін оятатын терең, шынайы әрі жарқын бейне.',
+      zh: '哈萨克斯坦人民艺术家倾情饰演体育场主管萨ныч，以厚重真挚的殿堂级演技赋予全片深沉的人性分量。',
     },
     badge: {
       ru: 'Звезда экрана',
@@ -214,10 +214,10 @@ export const CAST_DATA: CastMember[] = [
       zh: '叶尔波拉特·托古扎科夫 (Yerbolat Toguzakov)',
     },
     characterName: {
-      ru: 'Характерный образ',
-      en: 'Iconic Character Role',
-      kk: 'Характерлік бейне',
-      zh: '传奇国民演员（代表作《老人》）',
+      ru: 'Дворник стадиона',
+      en: 'Stadium Caretaker',
+      kk: 'Стадион аула сыпырушысы',
+      zh: '体育场老守门人（代表作《老人》）',
     },
     role: {
       ru: 'Легенда казахстанского кино («Шал»)',
@@ -304,7 +304,12 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
   },
   {
     name: { ru: 'Ола Кейру', en: 'Ola Keyru', kk: 'Ола Кейру', zh: '奥拉·凯鲁 (Ola Keyru)' },
-    role: { ru: 'Малик (Фаворит марафона)', en: 'Malik (Marathon Favorite)', kk: 'Малик (Марафон фавориті)', zh: '马利克（马拉松夺冠热门）' },
+    role: {
+      ru: 'Малик (добрый парень, играющий на камеру как дурак ради Динары)',
+      en: 'Malik (kind-hearted guy playing the fool on camera for Dinara)',
+      kk: 'Малик (Динара үшін камераға аңқау болып ойнайтын ақкөңіл жігіт)',
+      zh: '马利克（善良小伙，为爱在镜头前配合迪娜拉装傻，终点挺身护友）',
+    },
     image: './cast/ola_keyru.png',
   },
   {
@@ -334,12 +339,17 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
   },
   {
     name: { ru: 'Рустам Бекмухамбетов', en: 'Rustam Bekmukhambetov', kk: 'Рустам Бекмұхамбетов', zh: '鲁斯塔姆·别克穆罕别托夫' },
-    role: { ru: 'Завхоз стадиона Саныч', en: 'Stadium Manager Sanych', kk: 'Стадион шаруашылық меңгерушісі', zh: '体育场主管萨anych' },
+    role: {
+      ru: 'Магомед · Гладиатор лагеря JANA MEN',
+      en: 'Magomed · JANA MEN Camp Gladiator',
+      kk: 'Магомед · JANA MEN лагерінің гладиаторы',
+      zh: '马戈梅德 · JANA MEN 训练营十二巨人之一',
+    },
     image: './cast/rustam_bekmukhambetov.png',
   },
   {
     name: { ru: 'Диас Байтуов', en: 'Dias Baituov', kk: 'Диас Байтұов', zh: '迪亚斯·拜图奥夫' },
-    role: { ru: 'Характерный ансамбль', en: 'Character Ensemble', kk: 'Ансамбль актері', zh: '实力派群像演员' },
+    role: { ru: 'Старший опер', en: 'Senior Detective', kk: 'Аға жедел уәкіл', zh: '高级刑警' },
     image: './cast/dias_baituov.png',
   },
   {
@@ -354,7 +364,12 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
   },
   {
     name: { ru: 'Салим Айлазов', en: 'Salim Ailazov', kk: 'Сәлім Айлазов', zh: '萨利姆·艾拉佐夫' },
-    role: { ru: 'Магомед (Братство лагеря «Лишние»)', en: 'Magomed (Camp Brotherhood)', kk: 'Магомед («Артық емес» лагері)', zh: '马戈梅德（减重营室友）' },
+    role: {
+      ru: 'Братство 12 гигантов лагеря JANA MEN',
+      en: 'Brotherhood of 12 Giants (JANA MEN)',
+      kk: 'JANA MEN 12 алыбының бауырластығы',
+      zh: 'JANA MEN 十二巨人训练营兄弟连',
+    },
     image: './cast/salim_ailazov.png',
   },
   {
@@ -378,8 +393,13 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
     image: './cast/kuandyk_matkerimov.png',
   },
   {
-    name: { ru: 'Участники проекта JANA MEN', en: 'JANA MEN Camp Participants', kk: 'JANA MEN жобасының қатысушылары', zh: 'JANA MEN 真实减重学员群像' },
-    role: { ru: 'Реальное братство трансформации (сброс свыше 1500 кг)', en: 'Real Transformation Brotherhood (1,500+ kg lost)', kk: 'Нақты трансформация бауырластығы', zh: '真实减重公益运动群像（累计减重1500+公斤）' },
+    name: { ru: '12 гигантов проекта JANA MEN', en: '12 Giants of JANA MEN Camp', kk: 'JANA MEN жобасының 12 алыбы', zh: 'JANA MEN 十二巨人真实减重学员群像' },
+    role: {
+      ru: 'Братство лагеря и сцена за клеткой-сеткой у генератора (сброс 1500+ кг)',
+      en: 'Camp Brotherhood & The Wire-Mesh Cage Chorus Scene (1,500+ kg lost)',
+      kk: 'Тор-қоршау сахнасы мен бауырластық (1 500+ кг салмақ тастау)',
+      zh: '铁丝网合唱名场面与十二巨人兄弟连（累计减重1500+公斤）',
+    },
     image: './cast/janamen_participants.png',
   },
 ];
@@ -763,7 +783,7 @@ export const I18N = {
     subTitle: 'NOT EXTRA · АРТЫҚ ЕМЕС · 《绝不多余》',
     genre: 'Психологическое социально-спортивное драмеди',
     statusPill: 'РАННИЙ ПОСТПРОДАКШН (ЧЕРНОВОЙ МОНТАЖ)',
-    releasePill: 'РЕЛИЗ В КИНО: ВЕСНА 2027 (МАРТ – МАЙ)',
+    releasePill: 'РЕЛИЗ В КИНО: 4 МАРТА 2027 (ASCAR CINEMA)',
     soundOn: 'SOUND ON · ASMR',
     soundOff: 'SOUND OFF',
     nav: {
@@ -843,7 +863,7 @@ export const I18N = {
     subTitle: 'НЕ ЛИШНИЕ · 《绝不多余》 · АРТЫҚ ЕМЕС',
     genre: 'Psychological Sports Dramedy',
     statusPill: 'EARLY POST-PRODUCTION (ROUGH CUT STAGE)',
-    releasePill: 'THEATRICAL RELEASE: SPRING 2027 (MARCH – MAY)',
+    releasePill: 'THEATRICAL RELEASE: MARCH 4, 2027 (ASCAR CINEMA)',
     soundOn: 'SOUND ON · ASMR',
     soundOff: 'SOUND OFF',
     nav: {
@@ -911,7 +931,7 @@ export const I18N = {
       screeningRoomTitle: 'Reference Promo Reel Screening Room (3-Min Subtitled Assembly)',
       disclaimerBadge: 'Work-in-Progress Rough Cut Reference — Temp Un-cleared Music for Tonal Preview Only',
       disclaimerText:
-        'Note for buyers: The current 3-minute video with Chinese and English subtitles is an early rough-cut assembly utilizing temporary reference music (temp track). Final original score, VFX morphing, and Dolby Atmos mix deliver in Spring 2027.',
+        'Note for buyers: The current 3-minute promo reel is an early rough-cut assembly utilizing temporary reference music (temp track). Final original score, VFX morphing, and Dolby Atmos mix deliver ahead of the March 4, 2027 theatrical release (ASCAR Cinema).',
       downloadChinaDeck: 'Download China Export Pitch Deck (PDF)',
       downloadEnDeck: 'Download International Pitch Deck (PDF)',
       copyEmail: 'Copy Corporate Email',
@@ -923,7 +943,7 @@ export const I18N = {
     subTitle: 'НЕ ЛИШНИЕ · NOT EXTRA · 《绝不多余》',
     genre: 'Психологиялық әлеуметтік-спорттық драмеди',
     statusPill: 'ЕРТЕ ПОСТПРОДАКШН (БАСТАПҚЫ МОНТАЖ)',
-    releasePill: 'КИНОПРОКАТ: КӨКТЕМ 2027 (НАУРЫЗ – МАМЫР)',
+    releasePill: 'КИНОПРОКАТ: 4 НАУРЫЗ 2027 (ASCAR CINEMA)',
     soundOn: 'SOUND ON · ASMR',
     soundOff: 'SOUND OFF',
     nav: {
@@ -1003,7 +1023,7 @@ export const I18N = {
     subTitle: 'NOT EXTRA · 励志体育轻喜剧 / 剧情片 · 哈萨克斯坦',
     genre: '励志体育轻喜剧 / 剧情片 (Inspirational Sports Dramedy)',
     statusPill: '后期制作阶段（粗剪进行中 / ROUGH CUT IN PROGRESS）',
-    releasePill: '院线公映档期：2027年春季（3月至5月）',
+    releasePill: '院线公映档期：2027年3月4日（ASCAR Cinema）',
     soundOn: '开启沉浸音效 · ASMR',
     soundOff: '静音模式',
     nav: {

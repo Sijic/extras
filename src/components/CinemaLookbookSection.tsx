@@ -104,16 +104,16 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
       kk: '28ММ · ТҮНГІ ЖҮГІРУ ЖОЛЫ',
     },
     title: {
-      ru: 'Ночная дорожка · Роковой сбой дыхания',
-      en: 'The Night Track · Fatal Asthma Collapse',
-      zh: '深夜跑道 · 命运转折之夜',
-      kk: 'Түнгі жолақ · Тағдырлы түн',
+      ru: 'Ночная дорожка · Гибель Артёма и рюкзак с марафонкой',
+      en: 'The Night Track · Artyom’s Collapse & Backpack',
+      zh: '深夜跑道 · 命运转折与遗留的背包',
+      kk: 'Түнгі жолақ · Артёмның қазасы және рюкзагы',
     },
     caption: {
-      ru: 'Случайная гибель марафонца Артёма запускает цепь событий и путь искупления.',
-      en: 'Runner Artyom’s collapse on cracked asphalt ignites Rasul’s journey of atonement.',
-      zh: '跑者阿尔乔姆在开裂跑道上的意外倒下，开启拉苏尔的赎罪征程。',
-      kk: 'Марафоншы Артёмның кездейсоқ қазасы Расулдың өзін табу жолын бастайды.',
+      ru: 'От остановки сердца погибает Артём — бывший детдомовец и зэк, похудевший с 200 до 110 кг ради дочери Юли. В панике Расул забирает его рюкзак с марафонкой и дневником.',
+      en: 'Ex-orphan and former convict Artyom (200 → 110 kg for his daughter Yulia) suffers fatal cardiac arrest. In panic, Rasul takes his backpack, marathon jersey, and diary.',
+      zh: '曾从200公斤减至110公斤的阿尔乔姆突发心脏骤停倒下，拉苏尔慌乱中带走了他的背包、马拉松战袍与日记。',
+      kk: 'Қызы Юля үшін 200 келіден 110 келіге дейін арықтаған Артём түнгі жолақта көз жұмады. Расул оның рюкзагын, марафон жейдесін және күнделігін алып кетеді.',
     },
   },
   {
@@ -129,16 +129,16 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
       kk: '85ММ МАКРО · РЕКВИЗИТ',
     },
     title: {
-      ru: 'Тюремный штамп «ДОСМОТРЕНО» · Дневник Артёма',
-      en: 'Prison-Stamped Diary · The Camp Address',
-      zh: '盖有审查印章的日记 · 命运的线索',
-      kk: 'Түрме мөрі басылған күнделік · Лагерь мекенжайы',
+      ru: 'Рюкзак Артёма · Дневник, марафонка и пульсометр',
+      en: 'Artyom’s Backpack · Diary, Jersey & Heart-Rate Watch',
+      zh: '阿尔乔姆的背包 · 日记、马拉松战袍与心率表',
+      kk: 'Артёмның рюкзагы · Күнделік, марафонка және сағат',
     },
     caption: {
-      ru: 'Потрёпанная тетрадь со штампом досмотра и адресом центра «Лишние».',
-      en: 'The weathered prison-inspected notebook leading Rasul to the "Not Extra" camp.',
-      zh: '这本盖有监狱审查印章的破旧笔记本，指引拉苏尔找到“绝不多余”训练营。',
-      kk: 'Тексеру мөрі бар ескі дәптер Расулды «Артық емес» лагеріне жетелейді.',
+      ru: 'В рюкзаке Артёма — серая тетрадь со штампом «ДОСМОТРЕНО», зарисовками Джеки Чана и картой финишной арки, смарт-часы с зарядкой и синяя марафонка.',
+      en: 'Inside Artyom’s backpack: the prison-stamped diary with Jackie Chan sketches and finish-arch map, smartwatch with charger, and blue marathon jersey.',
+      zh: '背包里装着盖有审查印章、画满成龙招式与终点地图的灰色日记本、带充电器的心率表以及蓝色马拉松战袍。',
+      kk: 'Рюкзак ішінде «ДОСМОТРЕНО» мөрі мен Джеки Чан суреттері салынған сұр дәптер, смарт-сағат және көк марафонка бар.',
     },
   },
   {
@@ -154,16 +154,16 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
       kk: '40ММ · ЖАТТЫҒУ ЗАЛЫ',
     },
     title: {
-      ru: 'Построение JANA MEN · Братство в оранжевом',
-      en: 'JANA MEN Lineup · Brotherhood in Orange',
-      zh: 'JANA MEN 集结列队 · 橙色兄弟连',
-      kk: 'JANA MEN сап түзеуі · Бірлік пен жігер',
+      ru: '12 гигантов JANA MEN · От лагеря до клетки-сетки',
+      en: '12 JANA MEN Giants · Brotherhood & The Wire-Mesh Cage',
+      zh: 'JANA MEN 十二巨人 · 兄弟连与铁丝网名场面',
+      kk: 'JANA MEN 12 алыбы · Лагерь мен тор-қоршау сахнасы',
     },
     caption: {
-      ru: 'Реальные участники движения JANA MEN, сбросившие в сумме более 1 500 кг.',
-      en: 'Real JANA MEN camp alumni who collectively shed over 1,500 kg.',
-      zh: '真实减重公益组织 JANA MEN 学员本色出演，累计减重超1500公斤。',
-      kk: 'Жалпы 1 500 келіден астам салмақ тастаған JANA MEN қозғалысының нақты қатысушылары.',
+      ru: '12 реальных гигантов лагеря JANA MEN — герои народной комедийной сцены, где полиция загоняет их за хлипкую клетку-сетку у генератора, а они отбивают ритм и хором поют «Я — это ты».',
+      en: '12 real JANA MEN giants—including the crowd-pleasing comedy scene where police lock all 12 behind a rattling wire-mesh cage by a generator as they drum the beat and sing "Ya Eto Ty" in chorus.',
+      zh: '12位 JANA MEN 真实巨人——在全片最燃喜剧名场面中，12人被警察关在发电机旁的铁丝网后，敲击节拍齐声高唱金曲《我是你》。',
+      kk: 'JANA MEN лагерінің 12 алыбы — полиция оларды генератор жанындағы тор-қоршауға қамағанда, ырғақ соғып «Я — это ты» әнін хормен шырқайтын халықтық комедия сахнасы.',
     },
   },
   {
@@ -204,16 +204,16 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
       kk: '50ММ · КИІНУ БӨЛМЕСІ',
     },
     title: {
-      ru: 'Урок шнурков · Эльвира и Расул',
-      en: 'Tying the Knot · Elvira & Rasul',
-      zh: '系紧鞋带 · 艾尔薇拉与拉苏尔',
-      kk: 'Бәтеңке бауы · Эльвира мен Расул',
+      ru: 'Эльвира и Расул · Тихая поддержка и первое доверие',
+      en: 'Elvira & Rasul · Quiet Support & Growing Trust',
+      zh: '艾尔薇拉与拉苏尔 · 信任与心意相通',
+      kk: 'Эльвира мен Расул · Сенім мен жылулық',
     },
     caption: {
-      ru: 'Эльвира впервые учит взрослого великана завязывать двойной узел на кроссовках.',
-      en: 'Elvira gently teaches the 200-kg janitor to tie a secure double knot for the first time.',
-      zh: '外冷内热的管理员艾尔薇拉，第一次耐心教会200公斤的拉苏尔系紧双结。',
-      kk: 'Эльвира 200 келі алыпқа алғаш рет кроссовкасының бауын өзі байлауды үйретеді.',
+      ru: 'Строгий администратор центра Эльвира учит неграмотного Расула читать и верить в себя — так рождается их живая любовь, которая в финале приведёт к семье с приёмным сыном из детдома.',
+      en: 'Strict camp administrator Elvira teaches illiterate Rasul to read and believe in himself—sparking a deep love that leads them to build a family with an adopted son from an orphanage.',
+      zh: '外冷内热的管理员艾尔薇拉教不识字的拉苏尔读书识字、重拾自信——两人在训练营渐生情愫，结局共同收养孤儿院男孩组建温暖家庭。',
+      kk: 'Орталық әкімшісі Эльвира сауаты жоқ Расулға оқуды және өзіне сенуді үйретеді — екеуінің махаббаты финалда балалар үйінен ұл асырап алған бақытты отбасына ұласады.',
     },
   },
   {
@@ -382,6 +382,9 @@ const LOOKBOOK_COPY: Record<
     tab2: string;
     tab3: string;
     lightboxHint: string;
+    closeLabel: string;
+    prevLabel: string;
+    nextLabel: string;
   }
 > = {
   en: {
@@ -391,20 +394,20 @@ const LOOKBOOK_COPY: Record<
     authors: 'SERGEY BONDAREV · RASUL SHARAFEDDINOV · AITYM ZHAKUPOV',
     act1Tag: 'ACT I · 207 KG',
     act1Min: '00 — 30 MIN',
-    act1Title: 'The Night Track & Stolen Name',
+    act1Title: 'The Night Track, Backpack & Stolen Name',
     act1Body:
-      'An accidental death on the night track leaves 200-kg janitor Rasul holding runner Artyom’s SOS watch and Jackie Chan-filled diary—leading him under a borrowed name into the "Not Extra" camp.',
+      'When former convict Artyom dies of cardiac arrest on the night track, 207-kg illiterate janitor Rasul takes his backpack—holding his marathon jersey, Jackie Chan-filled diary, and smartwatch—and enters Aitym’s camp under a borrowed name.',
     act2Tag: 'ACT II · JANA MEN',
-    act2Min: '30 — 80 MIN',
-    act2Title: 'Camp Transformation & Shattered Idol',
+    act2Min: '30 — 75 MIN',
+    act2Title: '12 Giants, The Wire-Mesh Cage & Love',
     act2Body:
-      'Mentor Aitym strips away self-pity while Elvira teaches Rasul to tie his shoes and read—until Artyom’s daughter Yulia exposes her father as a con artist.',
+      'Among 12 JANA MEN giants—who rattle a police wire-mesh cage by a generator singing "Ya Eto Ty" in chorus—strict administrator Elvira teaches Rasul to read and believe in himself, sparking a genuine love.',
     act3Tag: 'ACT III · 42.2 KM',
     act3Min: '188 BPM CLIMAX',
-    act3Title: SHOW_B2B_SPOILERS ? '10 Meters From the Finish Arch' : 'The Final Stretch in Astana',
+    act3Title: SHOW_B2B_SPOILERS ? '10 Meters From Finish & New Family' : 'The Final Stretch in Astana',
     act3Body: SHOW_B2B_SPOILERS
-      ? 'Ten meters from the Astana Marathon finish arch at 188 BPM, Rasul turns his back on the medal to save Yulia from an asthma attack—finally reclaiming his own name.'
-      : 'At 188 BPM on the live Astana Marathon course, Rasul faces a defining choice at the finish line that changes everything.',
+      ? 'Ten meters from the Astana Marathon finish arch at 188 BPM, Rasul overcomes his childhood fear and saves Yulia’s life—leading to a sunlit finale where Rasul and Elvira raise their adopted son from an orphanage.'
+      : 'At 188 BPM on the live Astana Marathon course, Rasul faces a defining choice at the finish line that gives him a new life and a real family.',
     sheetTag: '35MM CINEMATOGRAPHY CONTACT SHEET · 12 ACTUAL FILM STILLS',
     sheetTitle: 'Visual Lookbook & Cinematography',
     tabAll: 'ALL (12)',
@@ -412,6 +415,9 @@ const LOOKBOOK_COPY: Record<
     tab2: 'ACT II',
     tab3: 'ACT III',
     lightboxHint: '← / → NAVIGATE · ESC CLOSE',
+    closeLabel: 'Close',
+    prevLabel: 'Previous frame',
+    nextLabel: 'Next frame',
   },
   zh: {
     visionTag: '导演与主创阐述 · 为什么这部电影无法被复制',
@@ -420,20 +426,20 @@ const LOOKBOOK_COPY: Record<
     authors: '谢尔盖·邦达列夫 · 拉苏尔·沙拉费丁诺夫 · 艾特姆·贾库波夫',
     act1Tag: '第一幕 · 207 公斤',
     act1Min: '00 — 30 分钟',
-    act1Title: '意外、身份与日记',
+    act1Title: '深夜跑道、背包与马拉松战袍',
     act1Body:
-      '200公斤球场清洁工拉苏尔因意外导致跑者阿尔乔姆身亡，带着对方的SOS心率表与写满成龙格言的日记，化名进入“绝不多余”减重营。',
+      '曾从200公斤减至110公斤的阿尔乔姆在深夜跑道突发心脏骤停身亡。207公斤清洁工拉苏尔慌乱中带走他的背包（内装马拉松战袍、画满成龙招式的日记本与心率表），化名“苏丹”闯入 JANA MEN 训练营。',
     act2Tag: '第二幕 · 减重营',
-    act2Min: '30 — 80 分钟',
-    act2Title: '减重蜕变与真相崩塌',
+    act2Min: '30 — 75 分钟',
+    act2Title: '十二巨人铁丝网合唱与真爱觉醒',
     act2Body:
-      '导师艾特姆撕开他的心理防线，管理员艾尔薇拉教他系鞋带与写字；直到阿尔乔姆的女儿尤莉亚揭露父亲实为骗子的残酷真相。',
+      '在12位 JANA MEN 巨人（被警方关进发电机旁铁丝网后齐声高唱《我是你》的爆笑名场面）之间，管理员艾尔薇拉教不识字的拉苏尔读书识字、重拾自信，两人萌生真挚爱情。',
     act3Tag: '第三幕 · 42.2 公里',
     act3Min: '188 次/分 高潮',
-    act3Title: SHOW_B2B_SPOILERS ? '距终点10米的转身救赎' : '阿斯塔纳赛道终点决战',
+    act3Title: SHOW_B2B_SPOILERS ? '终点前10米逆转与温暖新家' : '阿斯塔纳赛道终点决战',
     act3Body: SHOW_B2B_SPOILERS
-      ? '在阿斯塔纳万人马拉松终点前10米，心率飙升至188 BPM。拉苏尔放弃触手可及的奖牌，转身逆流救下哮喘发作的尤莉亚，第一次以真名站立。'
-      : '在阿斯塔纳万人马拉松赛道终点前，心率飙升至188 BPM，拉苏尔迎来改写命运的终极抉择。',
+      ? '在阿斯塔纳万人马拉松终点前10米，拉苏尔彻底战胜童年阴影并挺身救人；最终在阳光庭院里，拉苏尔与艾尔薇拉携手抚养从孤儿院收养的儿子，开启新生。'
+      : '在阿斯塔纳万人马拉松赛道终点前，心率飙升至188 BPM，拉苏尔迎来改写命运的终极抉择，赢得尊严与真正的家。',
     sheetTag: '35毫米实拍剧照接触印相 · 12帧真实电影画面',
     sheetTitle: '影片视觉风格与实拍剧照集',
     tabAll: '全部 (12)',
@@ -441,6 +447,9 @@ const LOOKBOOK_COPY: Record<
     tab2: '第二幕',
     tab3: '第三幕',
     lightboxHint: '← / → 切换 · ESC 关闭',
+    closeLabel: '关闭',
+    prevLabel: '上一帧',
+    nextLabel: '下一帧',
   },
   ru: {
     visionTag: 'ВИДЕНИЕ АВТОРОВ · МАНИФЕСТ РЕЖИССЁРА И ШОУРАННЕРА',
@@ -449,20 +458,20 @@ const LOOKBOOK_COPY: Record<
     authors: 'СЕРГЕЙ БОНДАРЕВ · РАСУЛ ШАРАФЕДДИНОВ · АЙТЫМ ЖАКУПОВ',
     act1Tag: 'АКТ I · 207 КГ',
     act1Min: '00 — 30 МИН',
-    act1Title: 'Ночная дорожка и чужое имя',
+    act1Title: 'Ночная дорожка, рюкзак и марафонка',
     act1Body:
-      'Случайная гибель марафонца Артёма на ночной дорожке оставляет 200-килограммовому уборщику Расулу его SOS-часы и дневник с цитатами Джеки Чана, приводя его под чужим именем в лагерь «Не лишние».',
+      'После гибели Артёма (бывшего детдомовца и зэка, похудевшего с 200 до 110 кг ради дочери Юли) 207-килограммовый уборщик Расул в панике забирает его рюкзак с марафонкой, серой тетрадью-дневником и пульсометром — и под именем «Султан» попадает в лагерь Айтыма.',
     act2Tag: 'АКТ II · ЛАГЕРЬ',
-    act2Min: '30 — 80 МИН',
-    act2Title: 'Трансформация и крах кумира',
+    act2Min: '30 — 75 МИН',
+    act2Title: '12 гигантов за клеткой-сеткой и любовь',
     act2Body:
-      'Наставник Айтым ломает жалость к себе, Эльвира учит завязывать шнурки и писать — пока дочь Артёма Юля не разрушает легенду, открыв, что её отец был аферистом.',
+      'Среди 12 гигантов JANA MEN — чья народная комедия взрывается за хлипкой клеткой-сеткой у генератора хоровым пением «Я — это ты» — строгий администратор Эльвира учит неграмотного Расула читать и верить в себя, и между ними рождается живая любовь.',
     act3Tag: 'АКТ III · 42.2 КМ',
     act3Min: '188 УД/М ФИНАЛ',
-    act3Title: SHOW_B2B_SPOILERS ? 'Разворот за 10 метров до финиша' : 'Финишная прямая в Астане',
+    act3Title: SHOW_B2B_SPOILERS ? 'Разворот за 10 метров до финиша и семья' : 'Финишная прямая в Астане',
     act3Body: SHOW_B2B_SPOILERS
-      ? 'За 10 метров до арки марафона Астаны при 188 уд/мин Расул отказывается от медали и разворачивается против толпы, чтобы спасти задыхающуюся Юлю и впервые обрести своё имя.'
-      : 'На реальной трассе марафона Астаны при пульсе 188 уд/мин Расул оказывается перед главным выбором своей жизни.',
+      ? 'За 10 метров до арки марафона Астаны Расул побеждает детский страх и спасает чужую жизнь (линия Юли). В солнечном финале они с Эльвирой воспитывают приёмного сына из детдома.'
+      : 'На реальной трассе марафона Астаны при пульсе 188 уд/мин Расул оказывается перед главным выбором своей жизни, который подарит ему собственное имя и настоящую семью.',
     sheetTag: '35ММ КОНТАКТ-ЛИСТ ФИЛЬМА · 12 РЕАЛЬНЫХ СТОП-КАДРОВ',
     sheetTitle: 'Визуальный лукбук и операторская работа',
     tabAll: 'ВСЕ (12)',
@@ -470,6 +479,9 @@ const LOOKBOOK_COPY: Record<
     tab2: 'АКТ II',
     tab3: 'АКТ III',
     lightboxHint: '← / → ЛИСТАТЬ · ESC ЗАКРЫТЬ',
+    closeLabel: 'Закрыть',
+    prevLabel: 'Предыдущий кадр',
+    nextLabel: 'Следующий кадр',
   },
   kk: {
     visionTag: 'АВТОРЛАР КӨЗҚАРАСЫ · РЕЖИССЁР ЖӘНЕ ШОУРАННЕР МАНИФЕСТІ',
@@ -478,20 +490,20 @@ const LOOKBOOK_COPY: Record<
     authors: 'СЕРГЕЙ БОНДАРЕВ · РАСУЛ ШАРАФЕДДИНОВ · АЙТЫМ ЖАҚЫПОВ',
     act1Tag: 'I АКТ · 207 КГ',
     act1Min: '00 — 30 МИН',
-    act1Title: 'Түнгі жолақ және бөтен есім',
+    act1Title: 'Түнгі жолақ, рюкзак және марафонка',
     act1Body:
-      'Түнгі жүгіру жолындағы марафоншы Артёмның кездейсоқ қазасы 200 келі тазалаушы Расулға оның SOS-сағаты мен Джеки Чан дәйексөздері жазылған күнделігін қалдырып, «Артық емес» лагеріне жетелейді.',
+      'Түнгі жолақта қызы Юля үшін 200-ден 110 келіге арықтаған Артём көз жұмады. 207 келі тазалаушы Расул оның рюкзагын (ішінде марафонка, күнделік және пульсометр) алып, «Сұлтан» есімімен Айтым лагеріне түседі.',
     act2Tag: 'II АКТ · JANA MEN',
-    act2Min: '30 — 80 МИН',
-    act2Title: 'Лагерьдегі өзгеріс және аңыздың күйреуі',
+    act2Min: '30 — 75 МИН',
+    act2Title: 'Тор-қоршаудағы 12 алып және махаббат',
     act2Body:
-      'Тәлімгер Айтым өзін аяу сезімін сындырады, Эльвира оған бәтеңке бауын байлау мен жазуды үйретеді — алайда Артёмның қызы Юля әкесінің алаяқ болғанын ашып береді.',
+      'Полиция 12 алыпты генератор жанындағы тор-қоршауға қамап, олар хормен «Я — это ты» әнін шырқайтын халықтық комедия ортасында Эльвира Расулға оқуды және өзіне сенуді үйретіп, екеуінің арасында шынайы махаббат туады.',
     act3Tag: 'III АКТ · 42.2 КМ',
     act3Min: '188 СОҚ/М ФИНАЛ',
-    act3Title: SHOW_B2B_SPOILERS ? 'Мәреге 10 метр қалғандағы шешім' : 'Астана марафонының шешуші сәті',
+    act3Title: SHOW_B2B_SPOILERS ? 'Мәреге 10 метр қалғанда және жаңа отбасы' : 'Астана марафонының шешуші сәті',
     act3Body: SHOW_B2B_SPOILERS
-      ? 'Астана марафонының мәре аркасына 10 метр қалғанда, жүрек соғысы 188-ге жеткен сәтте Расул медальдан бас тартып, демікпе ұстамасы басталған Юляны құтқару үшін кері бұрылады.'
-      : 'Астана марафонының шешуші шақырымдарында, жүрек соғысы 188-ге жеткен сәтте Расул өміріндегі ең маңызды таңдаудың алдында тұрады.',
+      ? 'Астана марафонының мәресіне 10 метр қалғанда Расул балалық қорқынышын жеңіп, өзге адамның өмірін құтқарады. Финалда Эльвира екеуі балалар үйінен ұл асырап алып, бақытты отбасы құрады.'
+      : 'Астана марафонының шешуші шақырымдарында Расул өміріндегі ең маңызды таңдаудың алдында тұрып, өз есімі мен отбасын табады.',
     sheetTag: '35ММ КИНО КАДРЛАРЫ · 12 НАҚТЫ СТОП-КАДР',
     sheetTitle: 'Фильмнің визуалды стилі мен кадрлары',
     tabAll: 'БАРЛЫҒЫ (12)',
@@ -499,6 +511,9 @@ const LOOKBOOK_COPY: Record<
     tab2: 'II АКТ',
     tab3: 'III АКТ',
     lightboxHint: '← / → АУЫСТЫРУ · ESC ЖАБУ',
+    closeLabel: 'Жабу',
+    prevLabel: 'Алдыңғы кадр',
+    nextLabel: 'Келесі кадр',
   },
 };
 
@@ -703,6 +718,8 @@ export const CinemaLookbookSection: React.FC<{ lang: UILang }> = ({ lang }) => {
       {/* FULLSCREEN 35MM CINEMA LIGHTBOX */}
       {activeLightboxFrame && lightboxIdx !== null && (
         <div
+          key={`lb-${lang}-${lightboxIdx}`}
+          data-testid="lookbook-lightbox"
           className="fixed inset-0 z-50 bg-[#03060C]/95 backdrop-blur-xl flex items-center justify-center p-4 sm:p-8"
           onClick={() => setLightboxIdx(null)}
         >
@@ -723,7 +740,7 @@ export const CinemaLookbookSection: React.FC<{ lang: UILang }> = ({ lang }) => {
                 type="button"
                 onClick={() => setLightboxIdx(null)}
                 className="p-1.5 rounded-full bg-[#111F36] text-[#94A3B8] hover:text-white"
-                aria-label="Close"
+                aria-label={t.closeLabel}
               >
                 <X className="w-4 h-4" />
               </button>
@@ -743,7 +760,7 @@ export const CinemaLookbookSection: React.FC<{ lang: UILang }> = ({ lang }) => {
                   setLightboxIdx((lightboxIdx - 1 + LOOKBOOK_FRAMES.length) % LOOKBOOK_FRAMES.length);
                 }}
                 className="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#060B14]/85 border border-white/20 hover:border-[#E61E2A] text-white flex items-center justify-center transition-colors"
-                aria-label="Previous"
+                aria-label={t.prevLabel}
               >
                 <ChevronLeft className="w-5 h-5" />
               </button>
@@ -754,7 +771,7 @@ export const CinemaLookbookSection: React.FC<{ lang: UILang }> = ({ lang }) => {
                   setLightboxIdx((lightboxIdx + 1) % LOOKBOOK_FRAMES.length);
                 }}
                 className="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#060B14]/85 border border-white/20 hover:border-[#E61E2A] text-white flex items-center justify-center transition-colors"
-                aria-label="Next"
+                aria-label={t.nextLabel}
               >
                 <ChevronRight className="w-5 h-5" />
               </button>

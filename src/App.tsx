@@ -113,30 +113,30 @@ interface PageCopy {
 
 const COPY: Record<UILang, PageCopy> = {
   en: {
-    docTitle: 'NOT EXTRA — Official International Sales & Distribution Website (Spring 2027)',
+    docTitle: 'NOT EXTRA — Official International Sales & Distribution Website (March 4, 2027 · ASCAR Cinema)',
     filmTitle: 'NOT EXTRA',
-    studioLine: 'BIG MOVIE STUDIO · JANA MEN',
+    studioLine: 'BIG MOVIE STUDIO · JANA MEN · ASCAR CINEMA',
     genre: 'INSPIRATIONAL SPORTS DRAMEDY · FEATURE FILM',
-    slateMeta: '2.39:1 SCOPE · 24 FPS · 4K DCP',
-    statusText: 'POST-PRODUCTION (ROUGH CUT IN PROGRESS)',
-    releaseText: 'THEATRICAL RELEASE: SPRING 2027',
+    slateMeta: '2.39:1 SCOPE · 105 MIN · 4K DCP',
+    statusText: 'POST-PRODUCTION · DISTRIBUTOR: ASCAR CINEMA',
+    releaseText: 'IN CINEMAS: MARCH 4, 2027',
     headerPromoBtn: 'Watch 3-Min Promo',
     headerDeckBtn: 'Pitch Deck PDF',
     headerTicketsBtn: 'Buy Tickets',
     heroPitch: 'The most unlikely man against the hardest distance.',
     heroHook: SHOW_B2B_SPOILERS
-      ? 'A 207-kg invisible stadium janitor steals a dead marathoner’s identity, enters a brutal weight-loss camp, and runs the 42.2 km Astana Marathon—turning back 10 meters from the finish line to save a life.'
-      : 'A 207-kg invisible stadium janitor steps into a dead marathoner’s shoes, survives a brutal weight-loss camp, and enters the real 42.2 km Astana Marathon—where the final meters demand the hardest choice of his life.',
-    heroPromoBtn: 'Watch 3-Min Subtitled Promo',
+      ? 'A 207-kg invisible stadium janitor takes deceased runner Artyom’s backpack, marathon jersey, and diary, enters Aitym’s camp among 12 giants, and runs the 42.2 km Astana Marathon—turning back 10 meters from the finish line to save a life and build a family with Elvira and their adopted son.'
+      : 'A 207-kg invisible stadium janitor takes deceased runner Artyom’s backpack, marathon jersey, and diary, survives a brutal weight-loss camp among 12 giants, and enters the real 42.2 km Astana Marathon—where the final meters demand the hardest choice of his life.',
+    heroPromoBtn: 'Watch 3-Min Official Promo',
     heroDeckBtn: 'Pitch Deck EN / 中文 (PDF)',
-    heroTicketsBtn: 'Book Cinema Tickets (Spring 2027)',
+    heroTicketsBtn: 'Book Cinema Tickets (March 4, 2027)',
     heroBridgeTag: 'ASIAN & GLOBAL AUDIENCE HOOK',
     heroBridgeBody:
       'Authentic physical weight-loss transformation inspired by the massive wave of “YOLO” meets the emotional redemption of “The Whale” and the warm underdog spirit of classic 1980s Hong Kong action cinema.',
     laceTag: 'SCENE 02 · TACTILE METAPHOR',
-    laceTitle: 'The Untied Shoelace & 10 Meters of Eternity',
+    laceTitle: 'The Finale Bow & 10 Meters of Eternity',
     laceDesc:
-      'An untied shoelace on the night track triggers the tragedy. Inside the camp, Elvira becomes the first person to teach a 207-kg adult how to tie a secure double knot—restoring his dignity step by step.',
+      'In the camp, strict administrator Elvira teaches illiterate Rasul to read and believe in himself—leading to a sunlit finale where Rasul easily bends down to tie a neat bow on the shoelace of their adopted son from an orphanage.',
     scalesTag: 'SCENE 03 · BRASS SCALES & X-RAY DIARY',
     scalesTitle: '“Your fear and resentment weigh more than your 200 kilograms.”',
     scalesDesc:
@@ -163,11 +163,11 @@ const COPY: Record<UILang, PageCopy> = {
     specsHeading: 'TECHNICAL & MARKET PASSPORT',
     specs: [
       { k: 'TITLES', v: 'NOT EXTRA', sub: 'Original: Ne Lishniye' },
-      { k: 'GENRE', v: 'Sports Dramedy', sub: 'Uplifting Human Drama', accent: true },
-      { k: 'MASTER FORMAT', v: '4K DCP · 2.39:1', sub: '4096 × 1716 · 24 fps DI' },
+      { k: 'GENRE & RATING', v: 'Sports Dramedy · 14+', sub: '105 min · Big Movie Studio × JANA MEN', accent: true },
+      { k: 'MASTER FORMAT', v: '4K / 2D DCP · 2.39:1', sub: '4096 × 1716 · 24 fps DI' },
       { k: 'AUDIO & STEMS', v: '5.1 & Dolby Atmos', sub: 'Full M&E for Dubbing' },
-      { k: 'RUNTIME & ORIGIN', v: '~115 min · KZ', sub: 'Big Movie Studio × JANA MEN' },
-      { k: 'DELIVERY', v: 'Spring 2027', sub: 'March – May 2027 (EN/ZH)', accent: true },
+      { k: 'KZ DISTRIBUTOR', v: 'ASCAR Cinema', sub: '~44% KZ share · 113 cinemas / 43 cities' },
+      { k: 'THEATRICAL RELEASE', v: 'March 4, 2027', sub: 'KZ Premiere · Global & China Open', accent: true },
     ],
     compsHeading: 'MARKET COMPARABLES & BOX-OFFICE PROOF',
     comps: [
@@ -206,10 +206,10 @@ const COPY: Record<UILang, PageCopy> = {
         body: 'Rough Cut assembly review open for acquisition executives. Winter 2026/27: bridge VFX, orchestral score, 5.1/Atmos mix & DI color.',
       },
       {
-        phase: 'PHASE 03 · MAR–MAY 2027',
-        badge: 'SPRING 2027',
-        title: '4K DCP Delivery (EN/ZH Subs) & World Premiere',
-        body: 'Delivery of theatrical 4K DCP, English & Chinese subtitled masters, complete M&E stems, and official theatrical launch.',
+        phase: 'PHASE 03 · MARCH 4, 2027',
+        badge: '4 MARCH 2027',
+        title: 'Theatrical Premiere with ASCAR Cinema & Global Rollout',
+        body: 'Wide theatrical launch on March 4, 2027 via ASCAR Cinema (113 cinemas across 43 KZ cities), 4K DCP with EN/ZH/KZ subtitles, and international release.',
       },
     ],
     dealTag: 'COMMERCIAL PARTNERSHIP & RIGHTS',
@@ -246,30 +246,30 @@ const COPY: Record<UILang, PageCopy> = {
   },
 
   zh: {
-    docTitle: '《绝不多余》 / 《并非多余》 — 官方大中华区发行与审片平台 (2027年春季)',
+    docTitle: '《绝不多余》 / 《并非多余》 — 官方大中华区发行与审片平台 (2027年3月4日公映 · ASCAR Cinema)',
     filmTitle: '《绝不多余》',
-    studioLine: 'BIG MOVIE STUDIO · JANA MEN',
+    studioLine: 'BIG MOVIE STUDIO · JANA MEN · ASCAR CINEMA',
     genre: '励志体育轻喜剧 / 剧情片 · 院线长片',
-    slateMeta: '2.39:1 宽银幕 · 24帧 · 4K DCP',
-    statusText: '后期制作阶段（粗剪进行中）',
-    releaseText: '院线公映档期：2027年春季',
+    slateMeta: '2.39:1 宽银幕 · 105分钟 · 4K DCP',
+    statusText: '后期制作 · 哈国发行方：ASCAR CINEMA',
+    releaseText: '院线公映：2027年3月4日',
     headerPromoBtn: '观看3分钟推介片',
     headerDeckBtn: '下载推介手册',
     headerTicketsBtn: '预订影票',
     heroPitch: '200公斤。42.2公里。你无法逃避过去，但你可以选择背负怎样的重量前行。',
     heroHook: SHOW_B2B_SPOILERS
-      ? '一名体重207公斤、被视作“透明人”的体育场清洁工，冒用逝去跑者的身份进入严苛减重营，踏上阿斯塔纳42.2公里全程马拉松赛道——在距离终点10米处毅然转身救人。'
-      : '一名体重207公斤、被视作“透明人”的体育场清洁工，冒用逝去跑者的身份进入严苛减重营，踏上阿斯塔纳42.2公里全程马拉松赛道，在终点线前迎来改写命运的终极抉择。',
+      ? '一名207公斤的体育场清洁工带走逝者阿尔乔姆装有马拉松战袍与日记的背包，化名闯入12位巨人的 JANA MEN 减重营，踏上阿斯塔纳42.2公里赛道——终点前10米毅然救人，结局与艾尔薇拉收养孤儿院男孩组建温暖新家。'
+      : '一名207公斤的体育场清洁工带走逝者阿尔乔姆装有马拉松战袍与日记的背包，进入12位巨人的减重营，踏上阿斯塔纳42.2公里全程马拉松赛道，在终点线前迎来改写命运的终极抉择。',
     heroPromoBtn: '播放3分钟中文字幕推介片',
     heroDeckBtn: '推介手册 EN / 中文 (PDF)',
-    heroTicketsBtn: '预订2027年春季影院观影票',
+    heroTicketsBtn: '预订2027年3月4日影院观影票',
     heroBridgeTag: '中哈文化共鸣 · 院线破圈基因',
     heroBridgeBody:
       '兼具《热辣滚烫》真实燃魂的减重蜕变共鸣、《鲸》直击人心的父女救赎深度，以及80年代成龙、李小龙黄金香港动作电影的草根逆袭热血精神。',
     laceTag: '第二幕 · 触觉意象与真实物理',
-    laceTitle: '散开的鞋带与决定命运的最后10米',
+    laceTitle: '从训练营觉醒到阳光庭院的新家',
     laceDesc:
-      '深夜跑道上一根散开的鞋带引发意外悲剧；在“绝不多余”训练营里，外冷内热的艾尔薇拉成为第一个教会207公斤的拉苏尔系紧双结、重拾尊严的人。',
+      '在训练营里，外冷内热的艾尔薇拉教不识字的拉苏尔读书与重拾自信；阳光结局中，拉苏尔轻松弯腰为他们从孤儿院收养的儿子系紧鞋带，迎来新生。',
     scalesTag: '第三幕 · 黄铜天平与日记X光透视',
     scalesTitle: '“你的恐惧与自卑，比你身上的200公斤更沉重。”',
     scalesDesc:
@@ -296,11 +296,11 @@ const COPY: Record<UILang, PageCopy> = {
     specsHeading: '影片技术参数与交付标准',
     specs: [
       { k: '中文片名', v: '《绝不多余》 / 《并非多余》', sub: '英文片名：NOT EXTRA' },
-      { k: '影片类型', v: '励志体育轻喜剧 / 剧情片', sub: '合家欢笑泪励志大片', accent: true },
-      { k: '母带规格', v: '4K DCP · 2.39:1', sub: '4096 × 1716 · 全流程DI调色' },
+      { k: '类型与片长', v: '体育轻喜剧 · 105分钟', sub: 'Big Movie Studio × JANA MEN', accent: true },
+      { k: '母带规格', v: '4K / 2D DCP · 2.39:1', sub: '4096 × 1716 · 全流程DI调色' },
       { k: '音频分轨', v: '5.1 & 杜比全景声', sub: '完整国际声道 (M&E) 便于译制' },
-      { k: '片长与产地', v: '约115分钟 · 哈萨克斯坦', sub: 'Big Movie Studio × JANA MEN' },
-      { k: '交付窗口', v: '2027年春季', sub: '3月至5月（含中英字幕）', accent: true },
+      { k: '哈国院线发行', v: 'ASCAR Cinema', sub: '哈萨克斯坦43城113家影院（~44%份额）' },
+      { k: '公映档期', v: '2027年3月4日', sub: '哈国首映 · 大中华区及全球开放', accent: true },
     ],
     compsHeading: '市场对标影片与票房验证',
     comps: [
@@ -339,10 +339,10 @@ const COPY: Record<UILang, PageCopy> = {
         body: '现阶段开放3分钟中字推介片与内部审片通道；冬季完成大桥视效、原创配乐、杜比混音与全片调色。',
       },
       {
-        phase: '第三阶段 · 2027年3–5月',
-        badge: '2027年春季',
-        title: '4K DCP及中英字幕母带交付与全球公映',
-        body: '正式交付4K DCP数字母带、中英文字幕、完整国际分轨（M&E）以及引进申报所需全套法律文件。',
+        phase: '第三阶段 · 2027年3月4日',
+        badge: '2027.03.04',
+        title: 'ASCAR Cinema 哈国公映与全球母带交付',
+        body: '2027年3月4日由 ASCAR Cinema 登陆哈国113家影院，同步交付4K DCP、中英字幕、完整国际分轨（M&E）及海外引进文件。',
       },
     ],
     dealTag: '大中华区版权开放与合作模式',
@@ -378,30 +378,30 @@ const COPY: Record<UILang, PageCopy> = {
   },
 
   ru: {
-    docTitle: 'НЕ ЛИШНИЕ — Официальный сайт для дистрибьюторов и фестивалей (Весна 2027)',
+    docTitle: 'НЕ ЛИШНИЕ — Официальный сайт фильма (Премьера 4 марта 2027 · ASCAR Cinema)',
     filmTitle: 'НЕ ЛИШНИЕ',
-    studioLine: 'BIG MOVIE STUDIO · JANA MEN',
-    genre: 'ПСИХОЛОГИЧЕСКОЕ СПОРТИВНОЕ ДРАМЕДИ · ПОЛНЫЙ МЕТР',
-    slateMeta: '2.39:1 ШИРОКИЙ ЭКРАН · 24 КАДР/С · 4K DCP',
-    statusText: 'ПОСТПРОДАКШН (ЧЕРНОВОЙ МОНТАЖ)',
-    releaseText: 'РЕЛИЗ В КИНО: ВЕСНА 2027',
+    studioLine: 'BIG MOVIE STUDIO · JANA MEN · ASCAR CINEMA',
+    genre: 'НАРОДНОЕ СПОРТИВНОЕ ДРАМЕДИ · ПОЛНЫЙ МЕТР · 14+',
+    slateMeta: '2.39:1 ШИРОКИЙ ЭКРАН · 105 МИН · 4K DCP',
+    statusText: 'ПРОКАТЧИК: ASCAR CINEMA',
+    releaseText: 'В КИНО С 4 МАРТА 2027',
     headerPromoBtn: 'Промо 3 мин',
     headerDeckBtn: 'Питч-дек PDF',
     headerTicketsBtn: 'Купить билеты',
     heroPitch: 'Самый неподходящий человек против самой тяжёлой дистанции.',
     heroHook: SHOW_B2B_SPOILERS
-      ? '207-килограммовый уборщик стадиона присваивает имя погибшего марафонца, попадает в жёсткий лагерь трансформации и выходит на трассу 42.2 км — чтобы за 10 метров до финиша развернуться ради спасения чужой жизни.'
-      : '207-килограммовый уборщик стадиона присваивает имя погибшего марафонца, проходит жёсткий лагерь трансформации и выходит на реальную трассу 42.2 км — где на финише его ждёт главный выбор жизни.',
+      ? '207-килограммовый уборщик стадиона забирает рюкзак погибшего Артёма с марафонкой и дневником, попадает под именем «Султан» в лагерь среди 12 гигантов и выходит на 42.2 км — чтобы за 10 метров до финиша спасти чужую жизнь и в финале обрести с Эльвирой семью и приёмного сына из детдома.'
+      : '207-килограммовый уборщик стадиона забирает рюкзак погибшего Артёма с марафонкой и дневником, проходит жёсткий лагерь среди 12 гигантов и выходит на реальную трассу 42.2 км — где на финише его ждёт главный выбор жизни.',
     heroPromoBtn: 'Смотреть 3-минутный промо-ролик',
     heroDeckBtn: 'Pitch Deck EN / 中文 (PDF)',
-    heroTicketsBtn: 'Купить билеты на премьеру (Весна 2027)',
-    heroBridgeTag: 'ПОТЕНЦИАЛ ДЛЯ КИТАЯ И МИРОВОГО ПРОКАТА',
+    heroTicketsBtn: 'Купить билеты на премьеру (4 марта 2027)',
+    heroBridgeTag: 'ПОТЕНЦИАЛ ДЛЯ КАЗАХСТАНА, КИТАЯ И МИРА',
     heroBridgeBody:
       'Реальная физическая трансформация в духе кассового феномена «YOLO» («Горячий и пряный») встречает психологическую глубину «Кита» и душевный драйв гонконгского кино 80-х с Джеки Чаном.',
-    laceTag: 'СЦЕНА 02 · ТАКТИЛЬНАЯ МЕТАФОРА',
-    laceTitle: 'Развязанный шнурок и 10 метров вечности',
+    laceTag: 'СЦЕНА 02 · ЭМОЦИОНАЛЬНАЯ АРКА',
+    laceTitle: 'От 207 кг до финала с приёмным сыном',
     laceDesc:
-      'Развязанный шнурок на ночной беговой дорожке запускает трагедию. В лагере Эльвира впервые учит 207-килограммового великана завязывать крепкий двойной узел — возвращая ему достоинство.',
+      'В лагере строгий администратор Эльвира учит неграмотного Расула читать и верить в себя, а в солнечном финале Расул уже легко завязывает бантик на шнурке их приёмного сына из детдома.',
     scalesTag: 'СЦЕНА 03 · ЛАТУННЫЕ ВЕСЫ И РЕНТГЕН ДНЕВНИКА',
     scalesTitle: '«Твой страх и обиды весят больше твоих 200 килограммов»',
     scalesDesc:
@@ -428,11 +428,11 @@ const COPY: Record<UILang, PageCopy> = {
     specsHeading: 'ТЕХНИЧЕСКИЙ И РЫНОЧНЫЙ ПАСПОРТ ФИЛЬМА',
     specs: [
       { k: 'НАЗВАНИЯ', v: 'НЕ ЛИШНИЕ / NOT EXTRA', sub: 'КНР: 《绝不多余》 / 《并非多余》' },
-      { k: 'ЖАНР', v: 'Спортивное драмеди', sub: 'Зрительское кино с юмором и драмой', accent: true },
-      { k: 'МАСТЕР-ФОРМАТ', v: '4K DCP · 2.39:1', sub: '4096 × 1716 · 24 кадр/с, полный DI' },
+      { k: 'ЖАНР И ХРОНОМЕТРАЖ', v: 'Драмеди · 105 мин · 14+', sub: 'Big Movie Studio × JANA MEN', accent: true },
+      { k: 'МАСТЕР-ФОРМАТ', v: '4K / 2D DCP · 2.39:1', sub: '4096 × 1716 · 24 кадр/с, полный DI' },
       { k: 'ЗВУК И ДОРОЖКИ', v: '5.1 и Dolby Atmos', sub: 'Чистая M&E дорожка для дубляжа' },
-      { k: 'ХРОНОМЕТРАЖ', v: '~115 мин · Казахстан', sub: 'Big Movie Studio × JANA MEN' },
-      { k: 'СДАЧА МАСТЕРА', v: 'Весна 2027', sub: 'Март – май 2027 (EN/ZH субтитры)', accent: true },
+      { k: 'ПРОКАТЧИК В РК', v: 'ASCAR Cinema', sub: '~44% рынка · 113 к/т в 43 городах' },
+      { k: 'ПРЕМЬЕРА В КИНО', v: '4 марта 2027', sub: 'Старт в РК · Мир и КНР открыты', accent: true },
     ],
     compsHeading: 'КАССОВЫЕ РЕФЕРЕНСЫ И ДОКАЗАТЕЛЬСТВО СПРОСА',
     comps: [
@@ -471,10 +471,10 @@ const COPY: Record<UILang, PageCopy> = {
         body: 'Открыт просмотр 3-минутного промо-ролика и рабочего монтажа; зимой завершаются VFX, саундтрек и цветокоррекция.',
       },
       {
-        phase: 'ЭТАП 03 · МАРТ – МАЙ 2027',
-        badge: 'ВЕСНА 2027',
-        title: 'Сдача 4K DCP и мировой кинопрокат',
-        body: 'Передача готового 4K DCP, английских и китайских субтитров, чистой дорожки M&E и выход в широкий прокат.',
+        phase: 'ЭТАП 03 · 4 МАРТА 2027',
+        badge: '4 МАРТА 2027',
+        title: 'Старт в кино с ASCAR Cinema и мировой прокат',
+        body: 'Четверг, 4 марта 2027 — старт в 113 кинотеатрах 43 городов РК с прокатчиком ASCAR Cinema, сдача 4K DCP с субтитрами KZ/EN/ZH и выход на зарубежные рынки.',
       },
     ],
     dealTag: 'ОТКРЫТЫЕ ТЕРРИТОРИИ И ФОРМАТ СДЕЛКИ',
@@ -510,23 +510,23 @@ const COPY: Record<UILang, PageCopy> = {
   },
 
   kk: {
-    docTitle: 'АРТЫҚ ЕМЕС — Халықаралық дистрибуция және ресми сайты (2027 көктем)',
+    docTitle: 'АРТЫҚ ЕМЕС — Фильмнің ресми сайты (Премьера 4 наурыз 2027 · ASCAR Cinema)',
     filmTitle: 'АРТЫҚ ЕМЕС',
-    studioLine: 'АЙТЫМ ЖАҚЫПОВТЫҢ ФИЛЬМІ · BIG MOVIE STUDIO',
-    genre: 'ПСИХОЛОГИЯЛЫҚ СПОРТТЫҚ ДРАМЕДИ · ТОЛЫҚ МЕТР',
-    slateMeta: '2.39:1 КЕҢ ЭКРАН · 24 КАДР/С · 4K DCP',
-    statusText: 'ПОСТПРОДАКШН (АЛДЫН АЛА МОНТАЖ)',
-    releaseText: 'КИНОПРОКАТ: 2027 КӨКТЕМ',
+    studioLine: 'BIG MOVIE STUDIO · JANA MEN · ASCAR CINEMA',
+    genre: 'ХАЛЫҚТЫҚ СПОРТТЫҚ ДРАМЕДИ · ТОЛЫҚ МЕТР · 14+',
+    slateMeta: '2.39:1 КЕҢ ЭКРАН · 105 МИН · 4K DCP',
+    statusText: 'ПРОКАТШЫ: ASCAR CINEMA',
+    releaseText: 'КИНОДА 4 НАУРЫЗ 2027',
     headerPromoBtn: 'Промо 3 мин',
     headerDeckBtn: 'Питч-дек PDF',
     headerTicketsBtn: 'Билет алу',
     heroPitch: 'Ең ауыр қашықтыққа қарсы шыққан ең күтпеген кейіпкер.',
     heroHook: SHOW_B2B_SPOILERS
-      ? '207 келі стадион тазалаушысы қаза тапқан марафоншының есімін иемденіп, қатал салмақ тастау лагеріне түседі және 42.2 шақырымдық Астана марафонына шығады — мәреге 10 метр қалғанда өзге адамның өмірін құтқару үшін кері бұрылу үшін.'
-      : '207 келі стадион тазалаушысы қаза тапқан марафоншының есімін иемденіп, қатал салмақ тастау лагерінен өтеді және 42.2 шақырымдық нағыз Астана марафонында өмірінің басты таңдауымен бетпе-бет келеді.',
+      ? '207 келі стадион тазалаушысы қаза тапқан Артёмның рюкзагын (марафонкасы мен күнделігін) алып, 12 алыптың лагеріне түседі және 42.2 шақырымдық Астана марафонында өзге адамның өмірін құтқарып, финалда Эльвирамен бірге балалар үйінен ұл асырап алады.'
+      : '207 келі стадион тазалаушысы қаза тапқан Артёмның рюкзагын (марафонкасы мен күнделігін) алып, 12 алыптың лагерінен өтеді және 42.2 шақырымдық нағыз Астана марафонында өмірінің басты таңдауымен бетпе-бет келеді.',
     heroPromoBtn: '3 минуттық промо-роликті көру',
     heroDeckBtn: 'Pitch Deck EN / 中文 (PDF)',
-    heroTicketsBtn: 'Премьераға билет алу (2027 көктем)',
+    heroTicketsBtn: 'Премьераға билет алу (4 наурыз 2027)',
     heroBridgeTag: 'ҚЫТАЙ ЖӘНЕ ХАЛЫҚАРАЛЫҚ НАРЫҚ ӘЛЕУЕТІ',
     heroBridgeBody:
       '«YOLO» феномені рухындағы шынайы физикалық өзгеріс, «Кит» фильмінің терең психологиясы және 80-жылдардағы Джеки Чан киносының жанды драйвы бір экранда тоғысады.',
@@ -558,12 +558,12 @@ const COPY: Record<UILang, PageCopy> = {
       'Фильмнің техникалық паспорты, кассалық референстері, 4K DCP кестесі және продюсермен тікелей байланыс.',
     specsHeading: 'ТЕХНИКАЛЫҚ ПАСПОРТ ЖӘНЕ СТАТУС',
     specs: [
-      { k: 'ҰЗАҚТЫҒЫ', v: '110 мин', sub: 'Толық метражды фильм' },
-      { k: 'ФОРМАТ', v: '4K DCP · 2.39:1', sub: '24 кадр/с · 5.1 / Atmos' },
-      { k: 'СТАТУСЫ', v: 'Постпродакшн', sub: 'Алдын ала монтаж дайын', accent: true },
-      { k: 'ТІЛДЕРІ', v: 'RU / KK', sub: 'EN және ZH субтитрлері' },
-      { k: 'ӨНДІРІС', v: 'Қазақстан', sub: 'Big Movie Studio · Астана' },
-      { k: 'РЕЛИЗ', v: '2027 көктем', sub: 'Наурыз – Мамыр 2027', accent: true },
+      { k: 'ҰЗАҚТЫҒЫ', v: '105 мин · 14+', sub: 'Толық метражды көркем фильм' },
+      { k: 'ФОРМАТ', v: '4K / 2D DCP · 2.39:1', sub: '24 кадр/с · 5.1 / Atmos' },
+      { k: 'ПРОКАТШЫ (ҚР)', v: 'ASCAR Cinema', sub: '43 қаладағы 113 кинотеатр', accent: true },
+      { k: 'ТІЛДЕРІ', v: 'RU / KK', sub: 'KK/EN/ZH субтитрлері мен дубляж' },
+      { k: 'ӨНДІРІС', v: 'Қазақстан', sub: 'Big Movie Studio × JANA MEN' },
+      { k: 'ПРЕМЬЕРА', v: '4 наурыз 2027', sub: 'ҚР прокаты · Әлемдік сатылым', accent: true },
     ],
     compsHeading: 'НАРЫҚТЫҚ РЕФЕРЕНСТЕР ЖӘНЕ КАССАЛЫҚ ДӘЛЕЛ',
     comps: [
@@ -602,10 +602,10 @@ const COPY: Record<UILang, PageCopy> = {
         body: 'Дистрибьюторлар үшін 3 минуттық промо және толық скринер ашық. Қыста — VFX, оркестрлік музыка және түс коррекциясы.',
       },
       {
-        phase: '3-КЕЗЕҢ · НАУ–МАМ 2027',
-        badge: '2027 КӨКТЕМ',
-        title: '4K DCP (EN/ZH/KK/RU) және әлемдік премьера',
-        body: 'Кинотеатрлық 4K DCP, субтитрлер мен халықаралық M&E жолақтарын тапсыру және прокатқа шығу.',
+        phase: '3-КЕЗЕҢ · 4 НАУРЫЗ 2027',
+        badge: '4 НАУРЫЗ 2027',
+        title: 'ASCAR Cinema прокат старты және әлемдік премьера',
+        body: '2027 жылғы 4 наурызда ASCAR Cinema арқылы ҚР 113 кинотеатрында старт, 4K DCP (KK/EN/ZH субтитрлері) және халықаралық M&E жолақтарын тапсыру.',
       },
     ],
     dealTag: 'ҚҰҚЫҚТАР ЖӘНЕ СЕРІКТЕСТІК ФОРМАТТАРЫ',
@@ -669,10 +669,11 @@ export default function App() {
   const [soundEnabled, setSoundEnabled] = useState<boolean>(false);
   const [showFullCredits, setShowFullCredits] = useState<boolean>(false);
   const [isPromoModalOpen, setIsPromoModalOpen] = useState<boolean>(false);
+  const [isPreviewPlaying, setIsPreviewPlaying] = useState<boolean>(false);
   const [copiedEmail, setCopiedEmail] = useState<boolean>(false);
   const [copiedWechat, setCopiedWechat] = useState<boolean>(false);
 
-  const heroBgRef = useRef<HTMLImageElement | null>(null);
+  const heroBgRef = useRef<HTMLDivElement | null>(null);
   const previewVideoRef = useRef<HTMLVideoElement | null>(null);
 
   const hideWesternSocials = lang === 'zh' || isChinaMarketUrl;
@@ -681,6 +682,9 @@ export default function App() {
 
   // Pause the tiny Hero preview loop while the full 3-min Promo Modal is open (zero decoder contention)
   useEffect(() => {
+    if (isPromoModalOpen) {
+      setIsPreviewPlaying(false);
+    }
     const pv = previewVideoRef.current;
     if (!pv) return;
     if (isPromoModalOpen) {
@@ -848,15 +852,17 @@ export default function App() {
                   <button
                     key={opt.code}
                     type="button"
-                    onClick={() => {
+                    aria-pressed={active}
+                    onClick={(e) => {
                       soundEngine.playUiTick();
                       setLang(opt.code);
+                      e.currentTarget.blur();
                     }}
                     data-testid={`lang-btn-${opt.code}`}
-                    className={`px-2 sm:px-2.5 py-1 rounded-full font-mono text-[10px] sm:text-[11px] font-bold tracking-wider transition-all ${
+                    className={`px-2 sm:px-2.5 py-1 rounded-full font-mono text-[10px] sm:text-[11px] font-bold tracking-wider transition-colors touch-manipulation select-none focus:outline-none ${
                       active
                         ? 'bg-[#E61E2A] text-white'
-                        : 'text-[#94A3B8] hover:text-white'
+                        : 'bg-transparent text-[#94A3B8] sm:hover:text-white'
                     }`}
                   >
                     {opt.label}
@@ -890,13 +896,15 @@ export default function App() {
         className="relative min-h-[92vh] flex flex-col justify-between pt-20 pb-16 sm:pb-24 overflow-hidden bg-[#0E7AE0]"
       >
         {/* Authentic 35mm Astana Stadium + Baiterek Skyline + Clear Blue Sky (94KB WebP) with Mouse 3D Parallax */}
-        <img
+        <div
           ref={heroBgRef}
-          src="./stills/hero_stadium_sky.webp"
-          alt=""
+          role="presentation"
           aria-hidden="true"
-          className="absolute inset-0 w-full h-full object-cover object-bottom pointer-events-none select-none transition-transform duration-300 ease-out"
-          style={{ transform: 'scale(1.03) translate3d(0px, 0px, 0)' }}
+          className="absolute inset-0 w-full h-full bg-cover bg-bottom pointer-events-none select-none transition-transform duration-300 ease-out"
+          style={{
+            backgroundImage: 'url(./stills/hero_stadium_sky.webp)',
+            transform: 'scale(1.03) translate3d(0px, 0px, 0)',
+          }}
         />
 
         {/* Delicate Editorial Contrast Scrim ONLY Behind Left Text (Lighter sunlit upper sky on RU so original blue cracked title pops naturally!) */}
@@ -1061,27 +1069,32 @@ export default function App() {
                 aria-label={c.heroPromoBtn}
                 className="group relative block w-full rounded-2xl overflow-hidden border-2 border-white/60 hover:border-[#E61E2A] bg-[#060B14] text-left shadow-[0_28px_70px_rgba(4,24,58,0.48)] transition-all"
               >
-                <div className="relative aspect-[16/10] w-full overflow-hidden bg-black">
-                  {!isPromoModalOpen ? (
+                <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#0B1424]">
+                  {/* Always-visible bright base still (24KB WebP) so Hero promo button NEVER renders a black box */}
+                  <img
+                    src="./stills/hero_vest_web.webp"
+                    alt={c.filmTitle}
+                    fetchPriority="high"
+                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700"
+                  />
+                  {!isPromoModalOpen && (
                     <video
                       ref={previewVideoRef}
-                      src="./hero_preview_loop.mp4?v=smooth3"
+                      src="./hero_preview_loop.mp4?v=clean4"
                       poster="./stills/hero_vest_web.webp"
                       autoPlay
                       muted
                       loop
                       playsInline
                       preload="metadata"
-                      className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700"
-                    />
-                  ) : (
-                    <img
-                      src="./stills/hero_vest_web.webp"
-                      alt={c.filmTitle}
-                      className="w-full h-full object-cover"
+                      onPlaying={() => setIsPreviewPlaying(true)}
+                      onError={() => setIsPreviewPlaying(false)}
+                      className={`absolute inset-0 w-full h-full object-cover group-hover:scale-[1.04] transition-all duration-700 ${
+                        isPreviewPlaying ? 'opacity-100' : 'opacity-0'
+                      }`}
                     />
                   )}
-                  {/* Solid Dark Frosted Bottom Scrim (84px) Cleanly Masks Any Burnt-In Preview Subtitles */}
+                  {/* Solid Dark Frosted Bottom Scrim (84px) Keeps Controls Crisp Over Cinema Frame */}
                   <div
                     className="pointer-events-none absolute inset-x-0 top-0 h-16"
                     style={{
@@ -1106,7 +1119,7 @@ export default function App() {
                         ? 'ПРОМО · 03:00'
                         : lang === 'ru'
                         ? 'ПРОМО · 03:00'
-                        : 'CHN SUBS · 03:00'}
+                        : 'PROMO · 03:00'}
                     </span>
                     <span className="px-2 py-1 rounded-full bg-[#060B14]/80 text-sky-300">
                       2.39:1
@@ -1612,13 +1625,15 @@ export default function App() {
                   href={CONTACT_CONFIG.pitchDeckUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group rounded-xl overflow-hidden border border-[#F8FAFC]/10 hover:border-[#E61E2A]/70 bg-[#040810] transition-all"
+                  className="group rounded-xl overflow-hidden border border-[#F8FAFC]/10 hover:border-[#E61E2A]/70 bg-[#0B1424] transition-all"
                 >
                   <img
-                    src={`./slides/cn_slide_${String(sNum).padStart(2, '0')}.png?v=6`}
+                    src={`./slides/thumb_cn_slide_${String(sNum).padStart(2, '0')}.webp?v=8`}
                     alt={`${c.deckSlideLabel} ${sNum}`}
+                    width={640}
+                    height={360}
                     className="w-full aspect-video object-cover group-hover:scale-[1.03] transition-transform duration-500"
-                    loading="lazy"
+                    loading="eager"
                     decoding="async"
                   />
                   <div className="px-3 py-2 font-mono text-[10px] text-[#94A3B8] flex justify-between">
