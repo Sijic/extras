@@ -76,7 +76,7 @@ export const CAST_DATA: CastMember[] = [
       kk: 'Басты рөл · Нақты трансформация',
       zh: '领衔主演 · 真实减重蜕变',
     },
-    image: './cast/yersultan_uais_portrait.jpg',
+    image: './cast/yersultan_uais_portrait.webp',
     spanClass: 'md:col-span-1 lg:col-span-1',
   },
   {
@@ -118,7 +118,7 @@ export const CAST_DATA: CastMember[] = [
       kk: 'Басты әйел рөлі',
       zh: '领衔女主角',
     },
-    image: './cast/guzel_zhan.png',
+    image: './cast/guzel_zhan.webp',
     spanClass: 'md:col-span-1 lg:col-span-1',
   },
   {
@@ -160,7 +160,7 @@ export const CAST_DATA: CastMember[] = [
       kk: 'Басты рөл',
       zh: '核心主演',
     },
-    image: './cast/mikhail_kalyuzhny.png',
+    image: './cast/mikhail_kalyuzhny.webp',
     spanClass: 'md:col-span-1 lg:col-span-1',
   },
   {
@@ -202,7 +202,7 @@ export const CAST_DATA: CastMember[] = [
       kk: 'Экран жұлдызы',
       zh: '国宝级戏骨',
     },
-    image: './cast/dulyga_akmolda.png',
+    image: './cast/dulyga_akmolda.webp',
     spanClass: 'md:col-span-1 lg:col-span-1',
   },
   {
@@ -244,7 +244,7 @@ export const CAST_DATA: CastMember[] = [
       kk: 'Кино аңызы',
       zh: '影坛传奇',
     },
-    image: './cast/yerbolat_toguzakov.jpg',
+    image: './cast/yerbolat_toguzakov.webp',
     spanClass: 'md:col-span-1 lg:col-span-1',
   },
   {
@@ -286,7 +286,7 @@ export const CAST_DATA: CastMember[] = [
       kk: 'Басты рөлдерде',
       zh: '领衔群像',
     },
-    image: './cast/anna_starchenko.png',
+    image: './cast/anna_starchenko.webp',
     spanClass: 'md:col-span-1 lg:col-span-1',
   },
 ];
@@ -295,12 +295,12 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
   {
     name: { ru: 'Айтым Жакупов', en: 'Aitym Zhakupov', kk: 'Айтым Жақұпов', zh: '艾特姆·贾库波夫 (Aitym Zhakupov)' },
     role: { ru: 'Наставник · Основатель JANA MEN', en: 'Mentor · Founder of JANA MEN', kk: 'Тәлімгер · JANA MEN негізін қалаушы', zh: '精神导师 · JANA MEN 创始人' },
-    image: './stills/still_aitym_mentor.jpg',
+    image: './stills/still_aitym_mentor.webp',
   },
   {
     name: { ru: 'Камила Фун-Со', en: 'Kamila Fun-So', kk: 'Камила Фун-Со', zh: '卡米拉·冯-索 (Kamila Fun-So)' },
     role: { ru: 'Динара / DINA_FIT (Фитнес-блогер)', en: 'Dinara / DINA_FIT (Influencer)', kk: 'Динара / DINA_FIT', zh: '迪娜拉 DINA_FIT（网红博主）' },
-    image: './cast/kamila_fun_so.jpg',
+    image: './cast/kamila_fun_so.webp',
   },
   {
     name: { ru: 'Ола Кейру', en: 'Ola Keyru', kk: 'Ола Кейру', zh: '奥拉·凯鲁 (Ola Keyru)' },
@@ -310,32 +310,32 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
       kk: 'Малик (Динара үшін камераға аңқау болып ойнайтын ақкөңіл жігіт)',
       zh: '马利克（善良小伙，为爱在镜头前配合迪娜拉装傻，终点挺身护友）',
     },
-    image: './cast/ola_keyru.png',
+    image: './cast/ola_keyru.webp',
   },
   {
     name: { ru: 'Расим Жубаев', en: 'Rasim Zhubaev', kk: 'Расим Жұбаев', zh: '拉西姆·朱巴耶夫 (Rasim Zhubaev)' },
     role: { ru: 'Отчим Расула (Флешбэки детства)', en: 'Rasul’s Stepfather', kk: 'Расулдың өгей әкесі', zh: '拉苏尔继父（童年梦魇）' },
-    image: './cast/rasim_zhubaev.png',
+    image: './cast/rasim_zhubaev.webp',
   },
   {
     name: { ru: 'Жасмин Бегалинова', en: 'Zhasmin Begalinova', kk: 'Жасмин Бегалинова', zh: '贾斯敏·别加利诺娃 (Zhasmin Begalinova)' },
     role: { ru: 'Юля (Дочь Артёма, бегунья)', en: 'Yulia (Artyom’s Daughter)', kk: 'Юля (Артемнің қызы)', zh: '尤莉亚（阿尔乔姆之女）' },
-    image: './cast/zhasmin_begalinova.png',
+    image: './cast/zhasmin_begalinova.webp',
   },
   {
     name: { ru: 'Светлана Подобедова', en: 'Svetlana Podobedova', kk: 'Светлана Подобедова', zh: '斯维特拉娜·波多别多娃 (Svetlana Podobedova)' },
     role: { ru: 'Олимпийская чемпионка · Камео', en: 'Olympic Champion · Special Cameo', kk: 'Олимпиада чемпионы', zh: '奥运冠军 · 特别出演' },
-    image: './cast/svetlana_podobedova.png',
+    image: './cast/svetlana_podobedova.webp',
   },
   {
     name: { ru: 'Шах-Мурат Ордабаев', en: 'Shakh-Murat Ordabaev', kk: 'Шах-Мұрат Ордабаев', zh: '沙赫-穆拉特·奥尔达巴耶夫' },
     role: { ru: 'Старший сержант полиции', en: 'Senior Police Sergeant', kk: 'Полиция сержанты', zh: '警长角色' },
-    image: './cast/shakh_murat_ordabaev.png',
+    image: './cast/shakh_murat_ordabaev.webp',
   },
   {
     name: { ru: 'Куантай Абдимади', en: 'Kuantai Abdimadi', kk: 'Қуантай Әбдімәди', zh: '库安泰·阿卜迪马迪' },
     role: { ru: 'Напарник патруля', en: 'Patrol Officer', kk: 'Патруль офицері', zh: '巡警角色' },
-    image: './cast/kuantai_abdimadi.png',
+    image: './cast/kuantai_abdimadi.webp',
   },
   {
     name: { ru: 'Рустам Бекмухамбетов', en: 'Rustam Bekmukhambetov', kk: 'Рустам Бекмұхамбетов', zh: '鲁斯塔姆·别克穆罕别托夫' },
@@ -345,22 +345,22 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
       kk: 'Магомед · JANA MEN лагерінің гладиаторы',
       zh: '马戈梅德 · JANA MEN 训练营十二巨人之一',
     },
-    image: './cast/rustam_bekmukhambetov.png',
+    image: './cast/rustam_bekmukhambetov.webp',
   },
   {
     name: { ru: 'Диас Байтуов', en: 'Dias Baituov', kk: 'Диас Байтұов', zh: '迪亚斯·拜图奥夫' },
     role: { ru: 'Старший опер', en: 'Senior Detective', kk: 'Аға жедел уәкіл', zh: '高级刑警' },
-    image: './cast/dias_baituov.png',
+    image: './cast/dias_baituov.webp',
   },
   {
     name: { ru: 'Ирина Ажмухамедова', en: 'Irina Azhmukhamedova', kk: 'Ирина Ажмұхамедова', zh: '伊琳娜·阿日穆哈梅多娃' },
     role: { ru: 'Тренер / Врач комиссии', en: 'Medical & Coaching Staff', kk: 'Дәрігер / Жаттықтырушы', zh: '体能教练 / 医疗官' },
-    image: './cast/irina_azhmukhamedova.png',
+    image: './cast/irina_azhmukhamedova.webp',
   },
   {
     name: { ru: 'Жалгас Жангазин', en: 'Zhalgas Zhangazin', kk: 'Жалғас Жанғазин', zh: '扎尔加斯·詹加津' },
     role: { ru: 'Молодой Артём', en: 'Young Artyom', kk: 'Жас Артём', zh: '青年阿尔乔姆' },
-    image: './cast/zhalgas_zhangazin.png',
+    image: './cast/zhalgas_zhangazin.webp',
   },
   {
     name: { ru: 'Салим Айлазов', en: 'Salim Ailazov', kk: 'Сәлім Айлазов', zh: '萨利姆·艾拉佐夫' },
@@ -370,27 +370,27 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
       kk: 'JANA MEN 12 алыбының бауырластығы',
       zh: 'JANA MEN 十二巨人训练营兄弟连',
     },
-    image: './cast/salim_ailazov.png',
+    image: './cast/salim_ailazov.webp',
   },
   {
     name: { ru: 'Расул Бахтияров', en: 'Rasul Bakhtiyarov', kk: 'Расул Бақтияров', zh: '拉苏尔·巴赫蒂亚罗夫' },
     role: { ru: 'Ансамбль фильма', en: 'Supporting Cast', kk: 'Фильм ансамблі', zh: '特邀演员' },
-    image: './cast/rasul_bakhtiyarov.png',
+    image: './cast/rasul_bakhtiyarov.webp',
   },
   {
     name: { ru: 'Карлыгаш Жакупова', en: 'Karlygash Zhakupova', kk: 'Қарлығаш Жақұпова', zh: '卡尔勒加什·贾库波娃' },
     role: { ru: 'Команда JANA MEN', en: 'JANA MEN Team', kk: 'JANA MEN командасы', zh: 'JANA MEN 核心团队' },
-    image: './cast/karlygash_zhakupova.png',
+    image: './cast/karlygash_zhakupova.webp',
   },
   {
     name: { ru: 'Расул Сабитов', en: 'Rasul Sabitov', kk: 'Расул Сабитов', zh: '拉苏尔·萨比托夫 (Rasul Sabitov)' },
     role: { ru: 'Реальный участник JANA MEN', en: 'Real Alumni of JANA MEN', kk: 'JANA MEN қатысушысы', zh: 'JANA MEN 真实减重学员' },
-    image: './cast/rasul_sabitov.png',
+    image: './cast/rasul_sabitov.webp',
   },
   {
     name: { ru: 'Куандык Маткеримов', en: 'Kuandyk Matkerimov', kk: 'Қуандық Мәткерімов', zh: '库安德克·马特克里莫夫 (Kuandyk Matkerimov)' },
     role: { ru: 'Реальный участник JANA MEN', en: 'Real Alumni of JANA MEN', kk: 'JANA MEN қатысушысы', zh: 'JANA MEN 真实减重学员' },
-    image: './cast/kuandyk_matkerimov.png',
+    image: './cast/kuandyk_matkerimov.webp',
   },
   {
     name: { ru: '12 гигантов проекта JANA MEN', en: '12 Giants of JANA MEN Camp', kk: 'JANA MEN жобасының 12 алыбы', zh: 'JANA MEN 十二巨人真实减重学员群像' },
@@ -400,7 +400,7 @@ export const ENSEMBLE_CAST_DATA: EnsembleActor[] = [
       kk: 'Тор-қоршау сахнасы мен бауырластық (1 500+ кг салмақ тастау)',
       zh: '铁丝网合唱名场面与十二巨人兄弟连（累计减重1500+公斤）',
     },
-    image: './cast/janamen_participants.png',
+    image: './cast/janamen_participants.webp',
   },
 ];
 
@@ -424,7 +424,7 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       kk: 'JANA MEN қозғалысының негізін қалаушы және фильмнің бас продюсері. Кадрда өз рөлін сомдап, жез таразы философиясы арқылы кейіпкерлердің рухын оятады.',
       zh: 'JANA MEN 真实减重公益运动创始人兼总制片人。在片中本色出演铁血而慈悲的导师艾特姆，其“黄铜天平”戏份是全片的精神内核。',
     },
-    photo: './crew/aitym.jpg',
+    photo: './crew/aitym.webp',
   },
   {
     name: {
@@ -445,7 +445,7 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       kk: 'Түпнұсқа идея авторы, шоураннер және Big Movie Studio жетекші продюсері. 60-тан астам жобаның авторы, өндіріс пен халықаралық дистрибуцияны басқарады.',
       zh: '原创故事概念发起人、剧集总监兼 Big Movie Studio 领衔制片人。拥有60余部影视制作经验，全面统筹本片创意、万人马拉松实景拍摄及国际发行合作。',
     },
-    photo: './crew/sergey_bondarev.gif',
+    photo: './crew/sergey_bondarev.webp',
     link: 'https://www.kinopoisk.ru/name/10238377/',
     linkLabel: 'Kinopoisk ↗',
   },
@@ -468,7 +468,7 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       kk: '«Я худею», «Толя-робот» және «Физрук» хиттерінің сценарий авторы. Теміртау тумасы ретінде терең драма мен жарқын драмедиді шебер ұштастырған.',
       zh: '现象级励志喜剧大片《我是如何减肥的》(I Am Losing Weight) 王牌编剧，出生于铁米尔套，深谙大众情感共鸣与商业叙事节奏。',
     },
-    photo: './crew/konstantin_mayer.jpg',
+    photo: './crew/konstantin_mayer.webp',
     link: 'https://www.kinopoisk.ru/name/2206458/',
     linkLabel: 'Kinopoisk ↗',
   },
@@ -491,7 +491,7 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       kk: 'Қаржылық жоспарлауды, заңдық базаны және Астанадағы түсірілім логистикасын басқарады.',
       zh: '全面负责影片预算管控、法务合规、阿斯塔纳市政协调及大型实景拍摄执行。',
     },
-    photo: './crew/bakhytzhan_kunshashova.png',
+    photo: './crew/bakhytzhan_kunshashova.webp',
   },
   {
     name: {
@@ -512,7 +512,7 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       kk: 'Қазақстандық режиссер әрі драматург («Борышкер», «Іңкәр»), психологиялық драма шебері.',
       zh: '哈萨克斯坦知名导演兼剧作家（代表作《债务人》《阿斯塔纳故事》），擅长细腻动人的现实主义情感表达。',
     },
-    photo: './crew/rasul_sharafeddinov.jpg',
+    photo: './crew/rasul_sharafeddinov.webp',
     link: 'https://www.kinopoisk.ru/name/6874809/',
     linkLabel: 'Kinopoisk ↗',
   },
@@ -535,7 +535,7 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       kk: 'Халықаралық деңгейдегі қоюшы-оператор әрі продюсер («DOMM», «Blue Escape», «КоКе», «Omir»).',
       zh: '国际级摄影指导兼制片人（曾参与好莱坞、印度及HBO项目），以极具冲击力的镜头语言构建全片色彩演进。',
     },
-    photo: './crew/mikhail_siryanov.png',
+    photo: './crew/mikhail_siryanov.webp',
     link: 'https://www.kinopoisk.ru/name/7080215/',
     linkLabel: 'Kinopoisk ↗',
   },
@@ -558,7 +558,7 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       kk: 'Ірі халықаралық экшен-жобалардың тәжірибелі екінші режиссері.',
       zh: '资深国际动作片第一副导演，精准把控万人马拉松实景跟拍与特技调度。',
     },
-    photo: './crew/elena_begaidarova.jpg',
+    photo: './crew/elena_begaidarova.webp',
   },
   {
     name: {
@@ -579,7 +579,7 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       kk: '25 жылдық тәжірибесі бар «Жыл дыбыс режиссері», фильмнің ASMR дыбыстық әлемін жасаушы.',
       zh: '从业25年的“年度最佳声音指导”，打造出极具生理沉浸感的呼吸声、鞋带摩擦与心率警报声学空间。',
     },
-    photo: './crew/evgeny_fetisov.png',
+    photo: './crew/evgeny_fetisov.webp',
   },
   {
     name: {
@@ -600,7 +600,7 @@ export const KEY_CREW_DATA: KeyCrewMember[] = [
       kk: 'Кейіпкердің киім мен грим эволюциясын жасаған жетекші шебер.',
       zh: '顶尖造型与服装设计指导，细腻呈现男主角从球场清洁工服到蓝色马拉松战袍的视觉蜕变。',
     },
-    photo: './crew/andrey_tsirulnik.png',
+    photo: './crew/andrey_tsirulnik.webp',
   },
 ];
 
@@ -678,7 +678,7 @@ export const HORIZONTAL_TRACK_STAGES = [
       kk: 'Стадион трибунасы астындағы қараңғылық (#090D16). Расулдың тар бөлмесінде Джеки Чан мен Брюс Лидің постерлері ілінген. Түнгі жолақта шешілген бау қайғылы оқиғаға әкеліп соғады.',
       zh: '体育场看台下的深灰幽闭空间（#090D16）。拉苏尔狭窄的房间墙上贴满80年代成龙与李小龙的香港动作片海报——这是他唯一的精神寄托。深夜跑道上散落的鞋带引发意外悲剧，跑者阿尔乔姆哮喘身亡，留下尖叫报警的SOS心率表与训练日记。',
     },
-    image: './stills/still_stadium_vest.jpg',
+    image: './stills/still_stadium_vest.webp',
   },
   {
     id: 'stage-2',
@@ -700,7 +700,7 @@ export const HORIZONTAL_TRACK_STAGES = [
       kk: '«Артық емес» лагерінде кадр #F97316 қызғылт сары энергияға толады. Басты рөлдегі Ерсұлтан Уаис түсірілім кезінде JANA MEN лагерінде нақты медициналық бақылаумен салмақ тастады.',
       zh: '进入“绝不多余”减重训练营，画面燃起 #F97316 的热血橙色。男主角叶尔苏丹·乌艾斯在拍摄期间于真实的 JANA MEN 训练营接受医学监督减重，汗水与肌肉颤抖100%真实（宛如《热辣滚烫》的极限蜕变）。导师艾特姆以黄铜天平叩问内心，艾尔薇拉教会他系紧人生第一个双结。',
     },
-    image: './stills/still_rasul_aitym_camp.jpg',
+    image: './stills/still_rasul_aitym_camp.webp',
   },
   {
     id: 'stage-3',
@@ -722,7 +722,7 @@ export const HORIZONTAL_TRACK_STAGES = [
       kk: 'Артемнің қызы Юля әкесінің алаяқ болғанын айтып, күнделік аңызын талқандайды. Бірақ көк марафон күртешесі (#0284C7) Расулдың кеудесіне дәл қонып, ол мыңдаған нақты марафоншылардың ағынына қосылады.',
       zh: '尤莉亚揭穿父亲阿尔乔姆实为骗子的真相，精神偶像轰然倒塌。但那件蓝色马拉松战袍（#0284C7）终于在拉苏尔胸前拉上了拉链。他从训练营雨棚跃下，汇入阿斯塔纳官方马拉松数千名真实跑者的滚滚洪流。',
     },
-    image: './stills/still_astana_marathon_crowd.jpg',
+    image: './stills/still_astana_marathon_crowd.webp',
   },
   {
     id: 'stage-4',
@@ -744,7 +744,7 @@ export const HORIZONTAL_TRACK_STAGES = [
       kk: 'Пульсометр 188 BPM (SOS) соғады. Мәре аркасына 10 метр қалғанда Расул балалық шақ қорқынышын жеңіп, медальдан бас тартады да, демікпеден құлаған Юляны ингалятормен құтқару үшін кері жүреді.',
       zh: '心率表飙升至188 BPM发出刺耳SOS警报。在距离终点拱门仅10米处，拉苏尔战胜了童年继父的梦魇。睁开眼面对触手可及的奖牌，他却毅然背对终点逆流而回，用吸入器救下哮喘发作倒地的尤莉亚，找回了自己的真名“拉苏尔”。',
     },
-    image: './stills/still_finish_arch.jpg',
+    image: './stills/still_finish_arch.webp',
   },
 ];
 

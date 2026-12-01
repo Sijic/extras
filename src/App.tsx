@@ -1174,13 +1174,13 @@ export default function App() {
                 <div>
                   <div className="aspect-[4/5] bg-slate-900 relative overflow-hidden flex items-center justify-center">
                     <img
-                      src={`${actor.image}?v=6`}
+                      src={`${actor.image}?v=9`}
                       alt={actor.actor[lang]}
                       className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-700"
-                      loading="lazy"
+                      loading="eager"
                       decoding="async"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#060B14]/90 via-transparent to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#060B14]/85 via-transparent to-transparent" />
                     <span className="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-[#060B14]/80 text-white font-mono text-[9px] font-semibold uppercase tracking-[0.14em]">
                       {actor.badge[lang]}
                     </span>
@@ -1236,15 +1236,15 @@ export default function App() {
                       } w-full relative overflow-hidden flex items-center justify-center`}
                     >
                       <img
-                        src={`${item.image}?v=6`}
+                        src={`${item.image}?v=9`}
                         alt={item.name[lang]}
                         className={`w-full h-full ${
                           isWideGroup ? 'object-cover object-center' : 'object-cover object-top'
                         } group-hover:scale-[1.03] transition-transform duration-700`}
-                        loading="lazy"
+                        loading="eager"
                         decoding="async"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#060B14]/90 via-transparent to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#060B14]/85 via-transparent to-transparent" />
                       <div className="absolute bottom-3 left-3.5 right-3.5">
                         <div className="font-unbounded font-bold text-xs sm:text-sm text-white leading-snug">
                           {item.name[lang]}
@@ -1267,10 +1267,10 @@ export default function App() {
                 <div>
                   <div className="flex items-center gap-4 mb-4">
                     <img
-                      src={crew.photo}
+                      src={`${crew.photo}?v=9`}
                       alt={crew.name[lang]}
                       className="w-14 h-14 rounded-xl object-cover object-top border border-slate-200 flex-shrink-0 bg-slate-100"
-                      loading="lazy"
+                      loading="eager"
                       decoding="async"
                     />
                     <div>

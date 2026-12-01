@@ -11,7 +11,7 @@ export const SHOW_B2B_SPOILERS: boolean = true;
 export const PROMO_VIDEO_CONFIG = {
   src: './promo_3min_ru.mp4?v=clean4',
   srcZh: './promo_3min_zh.mp4?v=smooth3',
-  poster: './stills/still_stadium_vest.jpg',
+  poster: './stills/still_stadium_vest.webp',
   durationLabel: '03:00',
   // Set requirePin to true if you want a 4-digit gate before playing the Rough Cut
   requirePin: false,

@@ -21,7 +21,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '01',
     act: 'act1',
     actLabel: { en: 'ACT I', zh: '第一幕', ru: 'АКТ I', kk: 'I АКТ' },
-    image: './stills/still_bridge_rasul.jpg',
+    image: './stills/still_bridge_rasul.webp',
     lens: {
       en: '35MM ANAMORPHIC · DAY',
       zh: '35毫米宽银幕 · 日景',
@@ -46,7 +46,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '02',
     act: 'act1',
     actLabel: { en: 'ACT I', zh: '第一幕', ru: 'АКТ I', kk: 'I АКТ' },
-    image: './stills/still_room_posters_80s.jpg',
+    image: './stills/still_room_posters_80s.webp',
     lens: {
       en: '35MM T2.0 · INTERIOR',
       zh: '35毫米 · 室内暖光',
@@ -71,7 +71,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '03',
     act: 'act1',
     actLabel: { en: 'ACT I', zh: '第一幕', ru: 'АКТ I', kk: 'I АКТ' },
-    image: './stills/still_stadium_vest.jpg',
+    image: './stills/still_stadium_vest.webp',
     lens: {
       en: '50MM · NIGHT STADIUM',
       zh: '50毫米 · 夜间球场',
@@ -96,7 +96,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '04',
     act: 'act1',
     actLabel: { en: 'ACT I', zh: '第一幕', ru: 'АКТ I', kk: 'I АКТ' },
-    image: './stills/still_track_night.jpg',
+    image: './stills/still_track_night.webp',
     lens: {
       en: '28MM WIDE · NIGHT TRACK',
       zh: '28毫米广角 · 深夜跑道',
@@ -121,7 +121,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '05',
     act: 'act1',
     actLabel: { en: 'ACT I', zh: '第一幕', ru: 'АКТ I', kk: 'I АКТ' },
-    image: './stills/still_diary_watch.jpg',
+    image: './stills/still_diary_watch.webp',
     lens: {
       en: '85MM MACRO · PROP',
       zh: '85毫米特写 · 日记道具',
@@ -146,7 +146,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '06',
     act: 'act2',
     actLabel: { en: 'ACT II', zh: '第二幕', ru: 'АКТ II', kk: 'II АКТ' },
-    image: './stills/still_janamen_orange_lineup.jpg',
+    image: './stills/still_janamen_orange_lineup.webp',
     lens: {
       en: '40MM · BACKLIT HAZE',
       zh: '40毫米 · 逆光训练馆',
@@ -171,7 +171,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '07',
     act: 'act2',
     actLabel: { en: 'ACT II', zh: '第二幕', ru: 'АКТ II', kk: 'II АКТ' },
-    image: './stills/still_aitym_mentor.jpg',
+    image: './stills/still_aitym_mentor.webp',
     lens: {
       en: '75MM CLOSE-UP · CAMP',
       zh: '75毫米特写 · 训练营',
@@ -196,7 +196,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '08',
     act: 'act2',
     actLabel: { en: 'ACT II', zh: '第二幕', ru: 'АКТ II', kk: 'II АКТ' },
-    image: './stills/still_elvira_shoelaces.jpg',
+    image: './stills/still_elvira_shoelaces.webp',
     lens: {
       en: '50MM · LOCKER ROOM',
       zh: '50毫米 · 更衣室',
@@ -221,7 +221,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '09',
     act: 'act2',
     actLabel: { en: 'ACT II', zh: '第二幕', ru: 'АКТ II', kk: 'II АКТ' },
-    image: './stills/still_camp_dining.jpg',
+    image: './stills/still_camp_dining.webp',
     lens: {
       en: '35MM · CAMP DINING',
       zh: '35毫米 · 营地食堂',
@@ -246,7 +246,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '10',
     act: 'act3',
     actLabel: { en: 'ACT III', zh: '第三幕', ru: 'АКТ III', kk: 'III АКТ' },
-    image: './stills/still_dulyga_blinds.jpg',
+    image: './stills/still_dulyga_blinds.webp',
     lens: {
       en: '50MM · MIRROR SHOT',
       zh: '50毫米 · 镜前构图',
@@ -271,7 +271,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '11',
     act: 'act3',
     actLabel: { en: 'ACT III', zh: '第三幕', ru: 'АКТ III', kk: 'III АКТ' },
-    image: './stills/still_rasul_bib261.jpg',
+    image: './stills/still_rasul_bib261.webp',
     lens: {
       en: '24MM LOW ANGLE · ASTANA',
       zh: '24毫米低角度 · 阿斯塔纳',
@@ -296,7 +296,7 @@ const LOOKBOOK_FRAMES: LookbookFrame[] = [
     frameNum: '12',
     act: 'act3',
     actLabel: { en: 'ACT III', zh: '第三幕', ru: 'АКТ III', kk: 'III АКТ' },
-    image: './stills/still_finish_arch.jpg',
+    image: './stills/still_finish_arch.webp',
     lens: {
       en: '85MM TELEPHOTO · MARATHON',
       zh: '85毫米长焦 · 万人马拉松',

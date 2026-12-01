@@ -42,7 +42,7 @@ const JOURNEY_COPY: Record<
         landmark: 'АСТАНА АРЕНА · СТАРТ',
         title: 'Невидимка в оранжевом жилете',
         body: 'Подтрибунная каморка, постеры Джеки Чана и тяжёлое дыхание. После ночной гибели Артёма (бывшего детдомовца и зэка, похудевшего с 200 до 110 кг ради дочери Юли) Расул в панике забирает его рюкзак — с марафонкой, дневником и пульсометром.',
-        image: './stills/still_stadium_vest.jpg',
+        image: './stills/still_stadium_vest.webp',
         caption: 'Акт I · Ночной стадион Астаны',
       },
       {
@@ -51,7 +51,7 @@ const JOURNEY_COPY: Record<
         landmark: 'МОСТ ЧЕРЕЗ ЕСИЛЬ · ЛАГЕРЬ JANA MEN',
         title: '12 гигантов, клетка-сетка и живая любовь',
         body: 'Надев марафонку Артёма под именем «Султан», Расул попадает в лагерь Айтыма среди 12 гигантов — чья комедия взрывается за клеткой-сеткой у генератора хоровым пением «Я — это ты». Эльвира учит его читать и верить в себя, и между ними рождается любовь.',
-        image: './stills/still_janamen_orange_lineup.jpg',
+        image: './stills/still_janamen_orange_lineup.webp',
         caption: 'Акт II · 12 гигантов лагеря JANA MEN',
       },
       {
@@ -60,7 +60,7 @@ const JOURNEY_COPY: Record<
         landmark: 'БАЙТЕРЕК · ХАН ШАТЫР · ПИРАМИДА',
         title: 'Новое дыхание и правда о дневнике',
         body: 'Килограммы уходят вместе со страхом. Впервые без стыда глядя в зеркало, Расул узнаёт правду о прошлом Артёма — и решает бежать уже не за чужую легенду, а ради живых.',
-        image: './stills/still_dulyga_blinds.jpg',
+        image: './stills/still_dulyga_blinds.webp',
         caption: 'Акт III · Достоинство и выбор',
       },
       {
@@ -73,7 +73,7 @@ const JOURNEY_COPY: Record<
         body: SHOW_B2B_SPOILERS
           ? 'Реальный марафон Астаны среди тысяч бегунов. За 10 метров до арки Расул побеждает детский страх и спасает чужую жизнь — а в солнечном финале они с Эльвирой воспитывают приёмного сына из детдома.'
           : 'Реальный марафон Астаны среди тысяч бегунов. На последних метрах дистанции Расул делает главный выбор жизни, обретая своё имя и настоящую семью.',
-        image: './stills/still_finish_arch.jpg',
+        image: './stills/still_finish_arch.webp',
         caption: 'Финал · Живая съёмка Астана Марафона',
       },
     ],
@@ -92,7 +92,7 @@ const JOURNEY_COPY: Record<
         landmark: 'АСТАНА АРЕНА · БАСТАУ',
         title: 'Қызғылт-сары жилеттегі «көрінбейтін» жан',
         body: 'Стадион астындағы бөлме мен Джеки Чан постерлері. Түнгі жолақта Артём көз жұмған соң, Расул оның рюкзагын (ішінде марафонка, күнделік және пульсометр) алып кетеді.',
-        image: './stills/still_stadium_vest.jpg',
+        image: './stills/still_stadium_vest.webp',
         caption: 'I Акт · Түнгі стадион',
       },
       {
@@ -101,7 +101,7 @@ const JOURNEY_COPY: Record<
         landmark: 'ЕСІЛ КӨПІРІ · JANA MEN ЛАГЕРІ',
         title: 'Тор-қоршаудағы 12 алып және махаббат',
         body: 'Артёмның марафонкасын киіп «Сұлтан» атымен 12 алыптың ортасына түскен Расул тор-қоршауда «Я — это ты» әнін бірге шырқайды. Эльвира оған оқуды және өзіне сенуді үйретіп, екеуінің арасында махаббат туады.',
-        image: './stills/still_janamen_orange_lineup.jpg',
+        image: './stills/still_janamen_orange_lineup.webp',
         caption: 'II Акт · JANA MEN лагерінің 12 алыбы',
       },
       {
@@ -110,7 +110,7 @@ const JOURNEY_COPY: Record<
         landmark: 'БӘЙТЕРЕК · ХАН ШАТЫР · ПИРАМИДА',
         title: 'Жаңа тыныс және күнделік шындығы',
         body: 'Артық салмақпен бірге қорқыныш та кетеді. Айнаға алғаш рет ұялмай қараған Расул Артём туралы ащы шындықты біліп, өз таңдауын жасайды.',
-        image: './stills/still_dulyga_blinds.jpg',
+        image: './stills/still_dulyga_blinds.webp',
         caption: 'III Акт · Абырой мен таңдау',
       },
       {
@@ -123,7 +123,7 @@ const JOURNEY_COPY: Record<
         body: SHOW_B2B_SPOILERS
           ? 'Мыңдаған желаяқ қатысқан нағыз Астана марафоны. Мәреге 10 метр қалғанда Расул өзге адамның өмірін құтқарып, финалда Эльвира екеуі балалар үйінен ұл асырап алады.'
           : 'Мыңдаған желаяқ қатысқан нағыз Астана марафоны. Қашықтықтың соңғы метрлерінде Расул өз есімі мен шынайы отбасына апарар шешім қабылдайды.',
-        image: './stills/still_finish_arch.jpg',
+        image: './stills/still_finish_arch.webp',
         caption: 'Финал · Нағыз Астана марафонындағы түсірілім',
       },
     ],
@@ -142,7 +142,7 @@ const JOURNEY_COPY: Record<
         landmark: 'ASTANA ARENA · START LINE',
         title: 'The Invisible Man & Artyom’s Backpack',
         body: 'A basement room lined with Jackie Chan posters. After former convict Artyom dies on the night track, Rasul panics and grabs his backpack—containing his marathon jersey, diary, and smartwatch.',
-        image: './stills/still_stadium_vest.jpg',
+        image: './stills/still_stadium_vest.webp',
         caption: 'Act I · Night Stadium, Astana',
       },
       {
@@ -151,7 +151,7 @@ const JOURNEY_COPY: Record<
         landmark: 'ISHIM BRIDGE · JANA MEN CAMP',
         title: '12 Giants, The Wire-Mesh Cage & Love',
         body: 'Wearing Artyom’s jersey as "Sultan," Rasul joins 12 JANA MEN giants—who rattle a police wire-mesh cage by a generator singing "Ya Eto Ty" together—while Elvira teaches him to read and believe in himself, sparking true love.',
-        image: './stills/still_janamen_orange_lineup.jpg',
+        image: './stills/still_janamen_orange_lineup.webp',
         caption: 'Act II · 12 Giants of JANA MEN Camp',
       },
       {
@@ -160,7 +160,7 @@ const JOURNEY_COPY: Record<
         landmark: 'BAITEREK · KHAN SHATYR · PYRAMID',
         title: 'Reclaiming Dignity & Facing the Truth',
         body: 'As the weight drops, so does the shame. Seeing himself in a mirror with pride for the first time, Rasul uncovers Artyom’s real past—and chooses to run for the living.',
-        image: './stills/still_dulyga_blinds.jpg',
+        image: './stills/still_dulyga_blinds.webp',
         caption: 'Act III · Pride and Choice',
       },
       {
@@ -173,7 +173,7 @@ const JOURNEY_COPY: Record<
         body: SHOW_B2B_SPOILERS
           ? 'Shot live inside the real Astana Marathon. Ten meters from the finish arch, Rasul conquers his childhood fear and saves Yulia—leading to a sunlit finale where he and Elvira raise their adopted son from an orphanage.'
           : 'Shot live inside the real Astana Marathon surrounded by thousands of runners. In the final heartbeat before the finish arch, Rasul makes a choice that earns his true name and a real family.',
-        image: './stills/still_finish_arch.jpg',
+        image: './stills/still_finish_arch.webp',
         caption: 'Finale · Live Astana Marathon Capture',
       },
     ],
@@ -192,7 +192,7 @@ const JOURNEY_COPY: Record<
         landmark: '阿斯塔纳竞技场 · 起点',
         title: '身着橙色背心的“透明人”与背包',
         body: '贴满成龙海报的看台储物间。深夜跑道上阿尔乔姆意外离世后，拉苏尔慌乱中带走他的背包——内装马拉松战袍、日记本与心率表。',
-        image: './stills/still_stadium_vest.jpg',
+        image: './stills/still_stadium_vest.webp',
         caption: '第一幕 · 深夜体育场',
       },
       {
@@ -201,7 +201,7 @@ const JOURNEY_COPY: Record<
         landmark: '伊希姆河大桥 · JANA MEN 训练营',
         title: '十二巨人铁丝网合唱与真爱觉醒',
         body: '穿上马拉松战袍化名“苏丹”加入12位 JANA MEN 巨人，被警察关进发电机旁铁丝网后齐唱《我是你》笑泪交织；艾尔薇拉教他读书与自信，两人萌生真爱。',
-        image: './stills/still_janamen_orange_lineup.jpg',
+        image: './stills/still_janamen_orange_lineup.webp',
         caption: '第二幕 · JANA MEN 十二巨人兄弟连',
       },
       {
@@ -210,7 +210,7 @@ const JOURNEY_COPY: Record<
         landmark: '巴伊杰列克观景塔 · 可汗之帐 · 和平宫',
         title: '轻盈呼吸与日记背后的真相',
         body: '随着体重一层层褪去，拉苏尔第一次自信地直视镜中的自己。在得知阿尔乔姆的真实过去后，他决定不再为虚幻传说而跑。',
-        image: './stills/still_dulyga_blinds.jpg',
+        image: './stills/still_dulyga_blinds.webp',
         caption: '第三幕 · 尊严与觉醒',
       },
       {
@@ -221,7 +221,7 @@ const JOURNEY_COPY: Record<
         body: SHOW_B2B_SPOILERS
           ? '阿斯塔纳官方万人马拉松实景拍摄。终点前10米拉苏尔战胜童年恐惧挺身救人；阳光结局中他与艾尔薇拉收养孤儿院男孩，组建真正的家。'
           : '阿斯塔纳官方万人马拉松实景拍摄。在触手可及的终点拱门前，拉苏尔迎来改写命运的终极一战——赢回真名与真正的家。',
-        image: './stills/still_finish_arch.jpg',
+        image: './stills/still_finish_arch.webp',
         caption: '高潮终章 · 万人马拉松真实赛场跟拍',
       },
     ],
